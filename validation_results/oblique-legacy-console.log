@@ -1,0 +1,140 @@
+warning: hugoniot.csv fit hug_fe_fit_thomas_alpha has no up range: no test points generated
+warning: hugoniot.csv fit hug_fe_fit_thomas_alpha_all has no up range: no test points generated
+warning: hugoniot.csv fit hug_fe_fit_brown2000_eps has no up range: no test points generated
+warning: hugoniot.csv fit hug_cu_fit_mitchellnellis has no up range: no test points generated
+warning: concrete.csv row FFHB96-1-0339 skipped: needs D, L, v and DOP
+warning: concrete.csv row FFHB96-LROD-13 skipped: needs D, L, v and DOP
+warning: oblique_plate.csv row WAL908-M86-2-2-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-2-4-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-2-5-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-2-6-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-2-8-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-3-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-3-45 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-6-45 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-1-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-2-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-6-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-9-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-25-13-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-7-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-19-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-24-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-6-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-7-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-8-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-11-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-16-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-19-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-20-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-24-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-26-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-27-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-4-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-6-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-8-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-11-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-15-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-16-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-20-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-22-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-26-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M86-3-27-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-2-1-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-2-3-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-2-7-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-2-9-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-2-10-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-1-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-4-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-7-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-8-50 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-4-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-5-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-7-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-25-10-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-1-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-10-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-17-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-21-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-25-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-26-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-27-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-34-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-1-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-4-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-10-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-11-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-18-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-19-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-21-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-23-35 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-1-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-4-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-8-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-12-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-18-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-19-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-21-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-23-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-25-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-26-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-M70-3-34-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-2-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-3-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-5-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-9-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-13-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row WAL908-T39-3-14-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row HUR50-M86-2in-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row HUR50-M70-2in-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row HUR50-T50E1-4in-30 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row HUR50-T50E1-3in-40 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+warning: oblique_plate.csv row FIT-LAMBERT-T14E3-200mm-55 skipped: needs D, plate thickness, obliquity, (v and outcome) or V50, and L or mass
+ArmorValidate 20261105-212425-quick-oblique-legacy: 11 cases, 2 threads -> validation_results/20261105-212425-quick-oblique-legacy.md
+
+[1/11] BRLH-M82-1.5in-55-N (oblique): 90 mm APC M82 APCBC (D 90.0 mm, 10.9 kg) vs 38 mm homogeneous armour (RHA/STS not specified) at 55 deg, V50 541 m/s
+    [BRLH-M82-1.5in-55-N] 541 m/s -> not perforated, Vr 0 m/s, 15% behind plate, core flag: perforated, 202 s
+    [BRLH-M82-1.5in-55-N] 649 m/s -> perforated, Vr 175 m/s, 76% behind plate, core flag: perforated, 71 s
+    [BRLH-M82-1.5in-55-N] 595 m/s -> perforated, Vr 117 m/s, 59% behind plate, core flag: perforated, 90 s
+    [BRLH-M82-1.5in-55-N] 568 m/s -> not perforated, Vr 0 m/s, 45% behind plate, core flag: perforated, 253 s
+    -> ok  V50 exp 541 sim 582 (+7.5%)  N 8.0 level 25, 9427 particles, 39500 steps, 10.3 min
+[2/11] NPG1944-MK29-2635 (oblique): 3-inch Mk 29-2 AP projectile (USN) APCBC (D 76.2 mm, 5.9 kg) vs 38 mm STS at 60 deg, 793 m/s (perforated)
+    [NPG1944-MK29-2635] 793 m/s -> perforated, Vr 248 m/s, 59% behind plate, core flag: perforated, 51 s
+    -> ok  perforated exp 1.0 sim 1.0 (-%)  N 8.0 level 25, 10855 particles, 4490 steps, 51 s
+[3/11] NPG1944-MK29-2634 (oblique): 3-inch Mk 29-2 AP projectile (USN) APCBC (D 76.2 mm, 5.9 kg) vs 38 mm STS at 60 deg, 766 m/s (partial)
+    [NPG1944-MK29-2634] 766 m/s -> perforated, Vr 181 m/s, 53% behind plate, core flag: perforated, 48 s
+    -> ok  perforated exp 0.0 sim 1.0 (-%)  N 8.0 level 25, 10855 particles, 5280 steps, 48 s
+[4/11] NPG1944-MK29-2726 (oblique): 3-inch Mk 29-2 AP projectile (USN) APCBC (D 76.2 mm, 5.9 kg) vs 50 mm STS at 45 deg, 630 m/s (partial)
+    [NPG1944-MK29-2726] 630 m/s -> not perforated, Vr 0 m/s, 19% behind plate, core flag: perforated, 120 s
+    -> stopped at time cap  perforated exp 0.0 sim 0.0 (-%)  N 8.0 level 25, 12577 particles, 12702 steps, 2.0 min
+[5/11] NPG1944-MK29-2725 (oblique): 3-inch Mk 29-2 AP projectile (USN) APCBC (D 76.2 mm, 5.9 kg) vs 50 mm STS at 45 deg, 657 m/s (perforated)
+    [NPG1944-MK29-2725] 657 m/s -> not perforated, Vr 0 m/s, 21% behind plate, core flag: perforated, 113 s
+    -> stopped at time cap  perforated exp 1.0 sim 0.0 (-%)  N 8.0 level 25, 12577 particles, 12236 steps, 113 s
+[6/11] NPG1244-M79-2.0-0 (oblique): 3-inch (76 mm) AP M79 shot AP (D 76.2 mm, 6.8 kg) vs 51 mm STS at 0 deg, V50 369 m/s
+    [NPG1244-M79-2.0-0] 369 m/s -> not perforated, Vr 0 m/s, 0% behind plate, core flag: not perforated, 14 s
+    [NPG1244-M79-2.0-0] 443 m/s -> not perforated, Vr 0 m/s, 6% behind plate, core flag: perforated, 21 s
+    [NPG1244-M79-2.0-0] 479 m/s -> not perforated, Vr 0 m/s, 16% behind plate, core flag: perforated, 30 s
+    [NPG1244-M79-2.0-0] 498 m/s -> not perforated, Vr 0 m/s, 22% behind plate, core flag: perforated, 46 s
+    -> ok (V50 above the bracket)  V50 exp 369 sim 507 (+37.5%)  N 8.0 level 25, 9297 particles, 13520 steps, 110 s
+[7/11] NPG1244-M79-2.0-40 (oblique): 3-inch (76 mm) AP M79 shot AP (D 76.2 mm, 6.8 kg) vs 51 mm STS at 40 deg, V50 495 m/s
+    [NPG1244-M79-2.0-40] 495 m/s -> not perforated, Vr 0 m/s, 10% behind plate, core flag: perforated, 133 s
+    [NPG1244-M79-2.0-40] 594 m/s -> not perforated, Vr 0 m/s, 24% behind plate, core flag: perforated, 111 s
+    [NPG1244-M79-2.0-40] 644 m/s -> perforated, Vr 126 m/s, 59% behind plate, core flag: perforated, 69 s
+    [NPG1244-M79-2.0-40] 619 m/s -> not perforated, Vr 0 m/s, 26% behind plate, core flag: perforated, 187 s
+    -> ok  V50 exp 495 sim 632 (+27.5%)  N 8.0 level 25, 11757 particles, 49471 steps, 8.3 min
+[8/11] BRLH-M82-2.5in-55-N (oblique): 90 mm APC M82 APCBC (D 90.0 mm, 10.9 kg) vs 64 mm homogeneous armour (RHA/STS not specified) at 55 deg, V50 763 m/s
+    [BRLH-M82-2.5in-55-N] 763 m/s -> not perforated, Vr 0 m/s, 20% behind plate, core flag: perforated, 443 s
+    [BRLH-M82-2.5in-55-N] 916 m/s -> perforated, Vr 205 m/s, 62% behind plate, core flag: perforated, 65 s
+    [BRLH-M82-2.5in-55-N] 840 m/s -> not perforated, Vr 0 m/s, 24% behind plate, core flag: perforated, 465 s
+    [BRLH-M82-2.5in-55-N] 878 m/s -> not perforated, Vr 0 m/s, 33% behind plate, core flag: perforated, 393 s
+    -> ok  V50 exp 763 sim 897 (+17.5%)  N 8.0 level 25, 15085 particles, 38999 steps, 22.8 min
+[9/11] HUR50-M82-3in-45 (oblique): 90 mm APC M82 APCBC (D 90.0 mm, 10.9 kg) vs 76 mm RHA at 45 deg, V50 716 m/s
+    [HUR50-M82-3in-45] 716 m/s -> not perforated, Vr 0 m/s, 4% behind plate, core flag: perforated, 298 s
+    [HUR50-M82-3in-45] 860 m/s -> not perforated, Vr 0 m/s, 20% behind plate, core flag: perforated, 331 s
+    [HUR50-M82-3in-45] 931 m/s -> perforated, Vr 203 m/s, 47% behind plate, core flag: perforated, 130 s
+    [HUR50-M82-3in-45] 895 m/s -> not perforated, Vr 0 m/s, 26% behind plate, core flag: perforated, 456 s
+    -> ok  V50 exp 716 sim 913 (+27.5%)  N 8.0 level 25, 17299 particles, 38193 steps, 20.3 min
+[10/11] BRLH-M62A1-4in-30-N (oblique): 3-inch (76 mm) APC M62A1 APCBC (D 76.2 mm, 6.99 kg) vs 102 mm homogeneous armour (RHA/STS not specified) at 30 deg, V50 729 m/s
+    [BRLH-M62A1-4in-30-N] 729 m/s -> ricochet, Vr 0 m/s, 0% behind plate, core flag: not perforated, 305 s
+    [BRLH-M62A1-4in-30-N] 875 m/s -> ricochet, Vr 0 m/s, 0% behind plate, core flag: not perforated, 160 s

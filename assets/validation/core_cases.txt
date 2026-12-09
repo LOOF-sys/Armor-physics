@@ -1,0 +1,61 @@
+# Representative subset run by `ArmorValidate --core`: one line per case id or whole category.
+# Chosen to span velocity, L/D, rod material and target type at a quick-suite cost of ~3 h on
+# 4 threads. The full set (long rods alone: 36 rows) takes ~10-14 h at the quick resolution.
+taylor
+# Hugoniot: tabulated shots (no fits) for iron (alpha branch, and one epsilon-branch point),
+# 304 stainless (steel), pure tungsten, copper, 2024 and 6061 aluminium, up = 0.1 - 2.1 km/s
+hug_fe_alpha_pt_01
+hug_fe_alpha_pt_02
+hug_fe_alpha_pt_03
+hug_fe_pt_02
+hug_ss304_pt_01
+hug_ss304_pt_02
+hug_w_pt_01
+hug_w_pt_02
+hug_cu_pt_01
+hug_cu_pt_02
+hug_al2024_pt_01
+hug_al2024_pt_02
+hug_al6061_pt_01
+hug_al6061_pt_02
+# spall: RHA, 4340, HY-100 and copper with modelled flyers (quartz flyers have no built-in material;
+# the thin-flyer M2 copper shots need --particles-across >= 31)
+spall_rha_01
+spall_rha_02
+spall_rha_03
+spall_4340_01
+spall_4340_02
+spall_4340_03
+spall_hy100_01
+spall_hy100_02
+spall_hy100_03
+spall_cu_06
+spall_cu_08
+# long rods into semi-infinite RHA / HzB: L/D 10, 20, 32; 1.0-2.1 km/s; WHA vs DU at equal mass
+HS-LD10-1005
+HS-LD10-1502
+HS-LD10-2134
+WO91-LD20-1070
+HS-LD20-1653
+MF90-W-LD20-1616
+MF90-DU-LD20-1683
+HS-LD32-1007
+HS-LD32-1590
+# ogive-nose steel into concrete (rigid-projectile regime, 35 and 51 MPa)
+FCT93-14
+FFHB96-LROD-2
+# tungsten-alloy rods through alumina tiles on steel backings (1.5 and 2.5 km/s)
+LWL96-150
+LWL96-152
+# full-calibre AP / APCBC against oblique armour plate (ballistic limits by bisection, and per-shot outcomes)
+BRLH-M82-1.5in-55-N
+BRLH-M82-2.5in-55-N
+HUR50-M82-3in-45
+NPG1944-MK29-2634
+NPG1944-MK29-2635
+NPG1944-MK29-2726
+NPG1944-MK29-2725
+NPG1244-M79-2.0-0
+NPG1244-M79-2.0-40
+BRLH-M62A1-4in-30-N
+FIT-THOMPSON-T14E3-200mm-55

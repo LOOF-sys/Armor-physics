@@ -1,0 +1,399 @@
+﻿warning: hugoniot.csv fit hug_fe_fit_thomas_alpha has no up range: no test points generated
+warning: hugoniot.csv fit hug_fe_fit_thomas_alpha_all has no up range: no test points generated
+warning: hugoniot.csv fit hug_fe_fit_brown2000_eps has no up range: no test points generated
+warning: hugoniot.csv fit hug_cu_fit_mitchellnellis has no up range: no test points generated
+warning: concrete.csv row FFHB96-1-0339 skipped: needs D, L, v and DOP
+warning: concrete.csv row FFHB96-LROD-13 skipped: needs D, L, v and DOP
+ArmorValidate 20261105-200551-quick-legacy: 50 cases, 4 threads -> validation_results/20261105-200551-quick-legacy.md
+
+[1/50] taylor_4340_343 (taylor): 4340 steel cylinder L0 8.1 mm, D0 7.62 mm at 343 m/s on a rigid anvil
+    -> ok  Lf exp 6.4 sim 6.8 (+6.9%)  N 8.0 level 22, 7644 particles, 980 steps, 3 s
+[2/50] taylor_fe_279 (taylor): Armco iron cylinder L0 12.6 mm, D0 7.62 mm at 279 m/s on a rigid anvil
+    -> ok  Lf exp 8.9 sim 7.0 (-21.6%)  N 8.0 level 22, 7840 particles, 1990 steps, 16 s
+[3/50] taylor_4340_282 (taylor): 4340 steel cylinder L0 12.7 mm, D0 7.62 mm at 282 m/s on a rigid anvil
+    [taylor_4340_282]     20 s  t 11.0 us  v 178.3 m/s  54.8 ms/step
+    [taylor_4340_282]     51 s  t 30.9 us  v 13.7 m/s  49.3 ms/step
+    -> ok  Lf exp 10.6 sim 8.4 (-20.5%)  N 8.0 level 22, 7840 particles, 1290 steps, 67 s
+[4/50] taylor_wha_193 (taylor): tungsten alloy cylinder L0 24.0 mm, D0 8.00 mm at 193 m/s on a rigid anvil
+    [taylor_wha_193]     20 s  t 22.1 us  v 148.2 m/s  30.3 ms/step
+    -> ok  Lf exp 21.3 sim 17.5 (-17.7%)  N 8.0 level 22, 8428 particles, 3050 steps, 28 s
+[5/50] taylor_wha_206 (taylor): tungsten alloy cylinder L0 24.0 mm, D0 8.00 mm at 206 m/s on a rigid anvil
+    -> ok  Lf exp 20.5 sim 16.4 (-20.2%)  N 8.0 level 22, 8428 particles, 3060 steps, 9 s
+[6/50] taylor_wha_220 (taylor): tungsten alloy cylinder L0 24.0 mm, D0 8.00 mm at 220 m/s on a rigid anvil
+    -> ok  Lf exp 19.8 sim 16.2 (-18.0%)  N 8.0 level 22, 8428 particles, 3350 steps, 10 s
+[7/50] taylor_cu_130 (taylor): OFHC copper cylinder L0 25.4 mm, D0 7.62 mm at 130 m/s on a rigid anvil
+    -> ok  Lf exp 19.6 sim 19.0 (-3.0%)  N 8.0 level 22, 8526 particles, 3210 steps, 11 s
+[8/50] taylor_cu_146 (taylor): OFHC copper cylinder L0 25.4 mm, D0 7.62 mm at 146 m/s on a rigid anvil
+    -> ok  Lf exp 18.7 sim 17.8 (-4.6%)  N 8.0 level 22, 8526 particles, 3200 steps, 11 s
+[9/50] taylor_cu_190 (taylor): OFHC copper cylinder L0 25.4 mm, D0 7.62 mm at 190 m/s on a rigid anvil
+    [taylor_cu_190]     20 s  t 109.8 us  v 61.9 m/s  5.8 ms/step
+    -> ok  Lf exp 16.2 sim 29.4 (+81.4%)  N 8.0 level 22, 8526 particles, 6300 steps, 29 s
+[10/50] taylor_fe_197 (taylor): Armco iron cylinder L0 25.4 mm, D0 7.62 mm at 197 m/s on a rigid anvil
+    [taylor_fe_197]     20 s  t 132.4 us  v 0.9 m/s  4.6 ms/step
+    -> ok  Lf exp 20.4 sim 25.0 (+22.9%)  N 8.0 level 22, 8526 particles, 4550 steps, 21 s
+[11/50] taylor_4340_208 (taylor): 4340 steel cylinder L0 25.4 mm, D0 7.62 mm at 208 m/s on a rigid anvil
+    -> ok  Lf exp 22.5 sim 20.4 (-9.4%)  N 8.0 level 22, 8526 particles, 2920 steps, 12 s
+[12/50] taylor_fe_221 (taylor): Armco iron cylinder L0 25.4 mm, D0 7.62 mm at 221 m/s on a rigid anvil
+    -> ok  Lf exp 19.8 sim 32.0 (+61.9%)  N 8.0 level 22, 8526 particles, 5290 steps, 13 s
+[13/50] HS-LD10-1005 (longrod): WHA rod L/D 10.0, D 5.80 mm, 1005 m/s into HzB BHN 255
+    [HS-LD10-1005]     21 s  t 13.0/230.8 us  P 6.2 mm  v 982 m/s  mass 82%  awake 155224  40.6 ms/step
+    [HS-LD10-1005]     51 s  t 22.9/230.8 us  P 8.9 mm  v 961 m/s  mass 68%  awake 155224  55.7 ms/step
+    [HS-LD10-1005]     81 s  t 33.2/230.8 us  P 11.1 mm  v 933 m/s  mass 54%  awake 155224  61.2 ms/step
+    [HS-LD10-1005]    112 s  t 43.0/230.8 us  P 12.8 mm  v 899 m/s  mass 41%  awake 155224  65.2 ms/step
+    [HS-LD10-1005]    142 s  t 49.9/230.8 us  P 13.9 mm  v 866 m/s  mass 33%  awake 155224  71.9 ms/step
+    [HS-LD10-1005]    173 s  t 60.8/230.8 us  P 14.9 mm  v 782 m/s  mass 18%  awake 155224  72.0 ms/step
+    [HS-LD10-1005]    203 s  t 70.8/230.8 us  P 15.6 mm  v 583 m/s  mass 7%  awake 155224  73.0 ms/step
+    [HS-LD10-1005]    234 s  t 80.1/230.8 us  P 15.8 mm  v 192 m/s  mass 1%  awake 155224  74.7 ms/step
+    -> ok  P exp 22.8 sim 15.9 (-30.4%)  N 6.0 level 22, 156924 particles, 3220 steps, 4.0 min
+[14/50] HS-LD10-1502 (longrod): WHA rod L/D 10.0, D 5.80 mm, 1502 m/s into HzB BHN 255
+    [HS-LD10-1502]     20 s  t 9.4/154.5 us  P 7.8 mm  v 1483 m/s  mass 83%  awake 143736  50.3 ms/step
+    [HS-LD10-1502]     51 s  t 17.2/154.5 us  P 13.4 mm  v 1469 m/s  mass 71%  awake 248545  70.6 ms/step
+    [HS-LD10-1502]     81 s  t 23.6/154.5 us  P 17.1 mm  v 1453 m/s  mass 61%  awake 257078  82.6 ms/step
+    [HS-LD10-1502]    111 s  t 30.7/154.5 us  P 21.3 mm  v 1431 m/s  mass 51%  awake 257159  86.8 ms/step
+    [HS-LD10-1502]    141 s  t 35.8/154.5 us  P 23.8 mm  v 1414 m/s  mass 43%  awake 264006  94.7 ms/step
+    [HS-LD10-1502]    172 s  t 40.1/154.5 us  P 26.0 mm  v 1394 m/s  mass 36%  awake 264093  102.1 ms/step
+    [HS-LD10-1502]    202 s  t 44.6/154.5 us  P 28.2 mm  v 1367 m/s  mass 29%  awake 264093  108.2 ms/step
+    [HS-LD10-1502]    233 s  t 49.1/154.5 us  P 30.6 mm  v 1329 m/s  mass 22%  awake 264093  113.3 ms/step
+    [HS-LD10-1502]    264 s  t 53.0/154.5 us  P 32.4 mm  v 1287 m/s  mass 16%  awake 264093  118.5 ms/step
+    [HS-LD10-1502]    295 s  t 57.2/154.5 us  P 34.1 mm  v 1217 m/s  mass 9%  awake 264093  122.6 ms/step
+    [HS-LD10-1502]    326 s  t 61.5/154.5 us  P 36.0 mm  v 1079 m/s  mass 3%  awake 264093  125.9 ms/step
+    [HS-LD10-1502]    357 s  t 66.2/154.5 us  P 37.3 mm  v 0 m/s  mass 0%  awake 264093  128.4 ms/step
+    [HS-LD10-1502]    389 s  t 69.6/154.5 us  P 38.4 mm  v 0 m/s  mass 0%  awake 264093  133.2 ms/step
+    [HS-LD10-1502]    420 s  t 74.3/154.5 us  P 39.1 mm  v 0 m/s  mass 0%  awake 264093  135.4 ms/step
+    [HS-LD10-1502]    450 s  t 76.4/154.5 us  P 39.1 mm  v 0 m/s  mass 0%  awake 264093  141.7 ms/step
+    -> ok  P exp 52.9 sim 39.0 (-26.2%)  N 6.0 level 22, 269764 particles, 3280 steps, 7.9 min
+[15/50] HS-LD10-2134 (longrod): WHA rod L/D 10.0, D 5.80 mm, 2134 m/s into HzB BHN 255
+    [HS-LD10-2134]     21 s  t 6.3/143.4 us  P 7.4 mm  v 2118 m/s  mass 85%  awake 100063  68.5 ms/step
+    [HS-LD10-2134]     52 s  t 10.1/143.4 us  P 12.7 mm  v 2113 m/s  mass 78%  awake 158508  107.4 ms/step
+    [HS-LD10-2134]     83 s  t 13.3/143.4 us  P 16.0 mm  v 2107 m/s  mass 72%  awake 203610  131.7 ms/step
+    [HS-LD10-2134]    114 s  t 16.2/143.4 us  P 19.2 mm  v 2099 m/s  mass 67%  awake 244145  147.9 ms/step
+    [HS-LD10-2134]    146 s  t 18.4/143.4 us  P 21.4 mm  v 2095 m/s  mass 62%  awake 273573  162.3 ms/step
+    [HS-LD10-2134]    179 s  t 20.4/143.4 us  P 22.9 mm  v 2090 m/s  mass 59%  awake 298969  178.9 ms/step
+    [HS-LD10-2134]    211 s  t 21.7/143.4 us  P 24.4 mm  v 2088 m/s  mass 56%  awake 312749  198.6 ms/step
+    [HS-LD10-2134]    241 s  t 22.5/143.4 us  P 25.1 mm  v 2085 m/s  mass 55%  awake 319633  217.1 ms/step
+    [HS-LD10-2134]    272 s  t 24.2/143.4 us  P 26.6 mm  v 2078 m/s  mass 52%  awake 322789  226.4 ms/step
+    [HS-LD10-2134]    306 s  t 25.4/143.4 us  P 27.8 mm  v 2074 m/s  mass 50%  awake 322806  243.2 ms/step
+    [HS-LD10-2134]    343 s  t 26.2/143.4 us  P 28.5 mm  v 2070 m/s  mass 48%  awake 322806  264.0 ms/step
+    [HS-LD10-2134]    375 s  t 26.9/143.4 us  P 29.7 mm  v 2067 m/s  mass 47%  awake 322806  280.1 ms/step
+    [HS-LD10-2134]    410 s  t 27.7/143.4 us  P 30.8 mm  v 2064 m/s  mass 46%  awake 322806  295.3 ms/step
+    [HS-LD10-2134]    441 s  t 29.3/143.4 us  P 32.1 mm  v 2057 m/s  mass 42%  awake 322806  299.7 ms/step
+    [HS-LD10-2134]    471 s  t 31.1/143.4 us  P 34.5 mm  v 2055 m/s  mass 39%  awake 322806  299.8 ms/step
+    [HS-LD10-2134]    501 s  t 32.9/143.4 us  P 36.6 mm  v 2043 m/s  mass 36%  awake 322811  299.9 ms/step
+    [HS-LD10-2134]    531 s  t 34.6/143.4 us  P 37.9 mm  v 2034 m/s  mass 33%  awake 323113  300.1 ms/step
+    [HS-LD10-2134]    565 s  t 36.9/143.4 us  P 40.1 mm  v 2018 m/s  mass 28%  awake 324966  298.9 ms/step
+    [HS-LD10-2134]    595 s  t 39.1/143.4 us  P 42.0 mm  v 2004 m/s  mass 24%  awake 330769  297.5 ms/step
+    [HS-LD10-2134]    626 s  t 41.4/143.4 us  P 44.5 mm  v 1988 m/s  mass 20%  awake 352030  296.7 ms/step
+    [HS-LD10-2134]    656 s  t 44.3/143.4 us  P 46.7 mm  v 1953 m/s  mass 15%  awake 352204  291.6 ms/step
+    [HS-LD10-2134]    687 s  t 47.3/143.4 us  P 50.2 mm  v 1884 m/s  mass 10%  awake 352204  285.1 ms/step
+    [HS-LD10-2134]    718 s  t 50.2/143.4 us  P 52.8 mm  v 1759 m/s  mass 6%  awake 352204  280.6 ms/step
+    [HS-LD10-2134]    749 s  t 52.6/143.4 us  P 54.8 mm  v 1548 m/s  mass 2%  awake 352204  278.6 ms/step
+    [HS-LD10-2134]    781 s  t 55.5/143.4 us  P 57.1 mm  v 0 m/s  mass 0%  awake 352204  276.0 ms/step
+    [HS-LD10-2134]    811 s  t 58.2/143.4 us  P 58.6 mm  v 0 m/s  mass 0%  awake 352204  275.0 ms/step
+    [HS-LD10-2134]    842 s  t 61.6/143.4 us  P 59.9 mm  v 0 m/s  mass 0%  awake 352213  271.7 ms/step
+    [HS-LD10-2134]    873 s  t 65.3/143.4 us  P 60.9 mm  v 0 m/s  mass 0%  awake 352322  269.4 ms/step
+    [HS-LD10-2134]    903 s  t 69.6/143.4 us  P 60.9 mm  v 0 m/s  mass 0%  awake 352569  266.5 ms/step
+    -> ok  P exp 76.5 sim 60.9 (-20.4%)  N 6.0 level 22, 360036 particles, 3400 steps, 15.1 min
+[16/50] MF90-DU-LD20-1683 (longrod): DU rod L/D 20.0, D 6.08 mm, 1683 m/s into RHA
+    [MF90-DU-LD20-1683]     21 s  t 11.1/302.1 us  P 10.4 mm  v 1677 m/s  mass 90%  awake 163453  44.9 ms/step
+    [MF90-DU-LD20-1683]     52 s  t 18.2/302.1 us  P 16.3 mm  v 1673 m/s  mass 85%  awake 255638  68.8 ms/step
+    [MF90-DU-LD20-1683]     83 s  t 23.7/302.1 us  P 20.3 mm  v 1671 m/s  mass 81%  awake 284724  85.3 ms/step
+    [MF90-DU-LD20-1683]    113 s  t 29.1/302.1 us  P 24.7 mm  v 1667 m/s  mass 76%  awake 284724  95.2 ms/step
+    [MF90-DU-LD20-1683]    146 s  t 34.5/302.1 us  P 28.9 mm  v 1665 m/s  mass 72%  awake 284724  103.2 ms/step
+    [MF90-DU-LD20-1683]    177 s  t 39.0/302.1 us  P 32.5 mm  v 1662 m/s  mass 69%  awake 284724  109.7 ms/step
+    [MF90-DU-LD20-1683]    207 s  t 42.9/302.1 us  P 34.8 mm  v 1659 m/s  mass 66%  awake 316613  115.6 ms/step
+    [MF90-DU-LD20-1683]    237 s  t 46.5/302.1 us  P 37.7 mm  v 1656 m/s  mass 63%  awake 353091  121.8 ms/step
+    [MF90-DU-LD20-1683]    269 s  t 50.5/302.1 us  P 40.5 mm  v 1653 m/s  mass 60%  awake 357263  126.8 ms/step
+    [MF90-DU-LD20-1683]    300 s  t 54.0/302.1 us  P 43.1 mm  v 1648 m/s  mass 57%  awake 360881  132.2 ms/step
+    [MF90-DU-LD20-1683]    332 s  t 57.8/302.1 us  P 46.1 mm  v 1644 m/s  mass 54%  awake 364256  136.6 ms/step
+    [MF90-DU-LD20-1683]    364 s  t 61.6/302.1 us  P 49.5 mm  v 1638 m/s  mass 51%  awake 376081  140.4 ms/step
+    [MF90-DU-LD20-1683]    394 s  t 64.8/302.1 us  P 51.9 mm  v 1633 m/s  mass 48%  awake 382739  143.8 ms/step
+    [MF90-DU-LD20-1683]    425 s  t 68.6/302.1 us  P 54.1 mm  v 1626 m/s  mass 43%  awake 382816  146.7 ms/step
+    [MF90-DU-LD20-1683]    456 s  t 72.4/302.1 us  P 57.0 mm  v 1618 m/s  mass 38%  awake 382817  148.9 ms/step
+    [MF90-DU-LD20-1683]    486 s  t 76.4/302.1 us  P 59.4 mm  v 1610 m/s  mass 30%  awake 382832  150.5 ms/step
+    [MF90-DU-LD20-1683]    518 s  t 80.3/302.1 us  P 62.2 mm  v 1602 m/s  mass 22%  awake 382855  152.3 ms/step
+    [MF90-DU-LD20-1683]    548 s  t 84.3/302.1 us  P 64.9 mm  v 1595 m/s  mass 16%  awake 382889  153.5 ms/step
+    [MF90-DU-LD20-1683]    579 s  t 87.4/302.1 us  P 66.9 mm  v 1586 m/s  mass 15%  awake 391467  156.4 ms/step
+    [MF90-DU-LD20-1683]    609 s  t 90.8/302.1 us  P 69.0 mm  v 1576 m/s  mass 12%  awake 409356  157.8 ms/step
+    [MF90-DU-LD20-1683]    640 s  t 94.3/302.1 us  P 71.2 mm  v 1565 m/s  mass 10%  awake 409619  159.5 ms/step
+    [MF90-DU-LD20-1683]    670 s  t 98.3/302.1 us  P 73.3 mm  v 1547 m/s  mass 8%  awake 414523  160.8 ms/step
+    [MF90-DU-LD20-1683]    701 s  t 102.2/302.1 us  P 75.0 mm  v 1525 m/s  mass 6%  awake 420211  162.0 ms/step
+    [MF90-DU-LD20-1683]    733 s  t 105.5/302.1 us  P 76.9 mm  v 1492 m/s  mass 3%  awake 449019  163.7 ms/step
+    [MF90-DU-LD20-1683]    764 s  t 108.2/302.1 us  P 78.3 mm  v 1468 m/s  mass 2%  awake 451231  166.5 ms/step
+    [MF90-DU-LD20-1683]    795 s  t 111.2/302.1 us  P 79.9 mm  v 1424 m/s  mass 1%  awake 451466  168.8 ms/step
+    [MF90-DU-LD20-1683]    828 s  t 114.6/302.1 us  P 81.9 mm  v 0 m/s  mass 0%  awake 452638  170.7 ms/step
+    [MF90-DU-LD20-1683]    860 s  t 117.9/302.1 us  P 83.3 mm  v 0 m/s  mass 0%  awake 454981  172.3 ms/step
+    [MF90-DU-LD20-1683]    892 s  t 121.5/302.1 us  P 84.9 mm  v 0 m/s  mass 0%  awake 460170  173.4 ms/step
+    [MF90-DU-LD20-1683]    922 s  t 125.0/302.1 us  P 86.3 mm  v 0 m/s  mass 0%  awake 461000  174.6 ms/step
+    [MF90-DU-LD20-1683]    954 s  t 128.7/302.1 us  P 88.1 mm  v 0 m/s  mass 0%  awake 461239  175.6 ms/step
+    [MF90-DU-LD20-1683]    986 s  t 132.6/302.1 us  P 89.0 mm  v 0 m/s  mass 0%  awake 461615  176.6 ms/step
+    [MF90-DU-LD20-1683]   1018 s  t 136.7/302.1 us  P 90.0 mm  v 0 m/s  mass 0%  awake 461872  177.6 ms/step
+    [MF90-DU-LD20-1683]   1050 s  t 140.9/302.1 us  P 89.9 mm  v 0 m/s  mass 0%  awake 461941  178.5 ms/step
+    [MF90-DU-LD20-1683]   1082 s  t 145.1/302.1 us  P 89.9 mm  v 0 m/s  mass 0%  awake 462240  179.4 ms/step
+    [MF90-DU-LD20-1683]   1113 s  t 148.6/302.1 us  P 89.9 mm  v 0 m/s  mass 0%  awake 463148  181.0 ms/step
+    -> ok  P exp 127.1 sim 89.8 (-29.3%)  N 6.0 level 22, 530978 particles, 6180 steps, 18.7 min
+[17/50] MF90-W-LD20-1616 (longrod): WHA rod L/D 20.0, D 6.19 mm, 1616 m/s into RHA
+    [MF90-W-LD20-1616]     21 s  t 12.9/306.4 us  P 11.8 mm  v 1605 m/s  mass 89%  awake 185659  40.6 ms/step
+    [MF90-W-LD20-1616]     52 s  t 20.4/306.4 us  P 17.1 mm  v 1601 m/s  mass 83%  awake 270944  64.8 ms/step
+    [MF90-W-LD20-1616]     82 s  t 26.1/306.4 us  P 20.8 mm  v 1596 m/s  mass 79%  awake 276155  78.9 ms/step
+    [MF90-W-LD20-1616]    113 s  t 30.5/306.4 us  P 24.3 mm  v 1593 m/s  mass 76%  awake 276155  92.5 ms/step
+    [MF90-W-LD20-1616]    144 s  t 36.1/306.4 us  P 27.6 mm  v 1588 m/s  mass 71%  awake 276240  98.6 ms/step
+    [MF90-W-LD20-1616]    175 s  t 41.9/306.4 us  P 31.0 mm  v 1582 m/s  mass 67%  awake 287311  102.9 ms/step
+    [MF90-W-LD20-1616]    205 s  t 46.8/306.4 us  P 34.0 mm  v 1577 m/s  mass 63%  awake 332510  107.4 ms/step
+    [MF90-W-LD20-1616]    237 s  t 51.5/306.4 us  P 36.9 mm  v 1571 m/s  mass 59%  awake 332832  112.1 ms/step
+    [MF90-W-LD20-1616]    268 s  t 55.7/306.4 us  P 39.8 mm  v 1565 m/s  mass 56%  awake 334296  116.4 ms/step
+    [MF90-W-LD20-1616]    299 s  t 60.1/306.4 us  P 42.2 mm  v 1558 m/s  mass 52%  awake 334908  119.4 ms/step
+    [MF90-W-LD20-1616]    329 s  t 64.7/306.4 us  P 45.0 mm  v 1552 m/s  mass 48%  awake 335347  122.0 ms/step
+    [MF90-W-LD20-1616]    360 s  t 69.5/306.4 us  P 48.1 mm  v 1544 m/s  mass 42%  awake 336527  124.4 ms/step
+    [MF90-W-LD20-1616]    390 s  t 74.2/306.4 us  P 50.4 mm  v 1538 m/s  mass 34%  awake 340252  126.2 ms/step
+    [MF90-W-LD20-1616]    420 s  t 79.1/306.4 us  P 53.0 mm  v 1536 m/s  mass 27%  awake 355936  127.4 ms/step
+    [MF90-W-LD20-1616]    450 s  t 83.9/306.4 us  P 55.7 mm  v 1525 m/s  mass 23%  awake 357858  128.7 ms/step
+    [MF90-W-LD20-1616]    481 s  t 88.5/306.4 us  P 57.9 mm  v 1511 m/s  mass 20%  awake 360072  129.9 ms/step
+    [MF90-W-LD20-1616]    511 s  t 92.9/306.4 us  P 59.9 mm  v 1495 m/s  mass 16%  awake 369735  131.4 ms/step
+    [MF90-W-LD20-1616]    542 s  t 97.0/306.4 us  P 62.1 mm  v 1479 m/s  mass 13%  awake 376439  133.4 ms/step
+    [MF90-W-LD20-1616]    572 s  t 101.2/306.4 us  P 64.2 mm  v 1462 m/s  mass 10%  awake 377170  135.3 ms/step
+    [MF90-W-LD20-1616]    603 s  t 105.8/306.4 us  P 66.0 mm  v 1434 m/s  mass 8%  awake 379750  136.8 ms/step
+    [MF90-W-LD20-1616]    634 s  t 109.7/306.4 us  P 67.3 mm  v 1398 m/s  mass 6%  awake 399194  138.4 ms/step
+    [MF90-W-LD20-1616]    666 s  t 114.0/306.4 us  P 68.8 mm  v 1344 m/s  mass 2%  awake 402238  140.2 ms/step
+    [MF90-W-LD20-1616]    696 s  t 117.4/306.4 us  P 69.9 mm  v 1289 m/s  mass 1%  awake 403472  142.1 ms/step
+    [MF90-W-LD20-1616]    728 s  t 121.4/306.4 us  P 72.7 mm  v 0 m/s  mass 0%  awake 405001  143.5 ms/step
+    [MF90-W-LD20-1616]    759 s  t 125.8/306.4 us  P 73.9 mm  v 0 m/s  mass 0%  awake 410144  144.9 ms/step
+    [MF90-W-LD20-1616]    792 s  t 129.6/306.4 us  P 74.5 mm  v 0 m/s  mass 0%  awake 416717  146.6 ms/step
+    [MF90-W-LD20-1616]    823 s  t 133.5/306.4 us  P 74.8 mm  v 0 m/s  mass 0%  awake 419459  148.6 ms/step
+    [MF90-W-LD20-1616]    854 s  t 137.4/306.4 us  P 75.0 mm  v 0 m/s  mass 0%  awake 427988  150.3 ms/step
+    [MF90-W-LD20-1616]    885 s  t 142.0/306.4 us  P 74.8 mm  v 0 m/s  mass 0%  awake 428508  151.6 ms/step
+    -> ok  P exp 104.2 sim 74.8 (-28.2%)  N 6.0 level 22, 440764 particles, 5930 steps, 15.1 min
+[18/50] HS-LD20-1653 (longrod): WHA rod L/D 20.0, D 5.80 mm, 1653 m/s into HzB BHN 255
+    [HS-LD20-1653]     21 s  t 12.0/280.7 us  P 11.0 mm  v 1642 m/s  mass 89%  awake 183885  40.7 ms/step
+    [HS-LD20-1653]     52 s  t 18.9/280.7 us  P 16.3 mm  v 1638 m/s  mass 83%  awake 271037  64.8 ms/step
+    [HS-LD20-1653]     83 s  t 23.6/280.7 us  P 19.1 mm  v 1634 m/s  mass 79%  awake 279450  82.2 ms/step
+    [HS-LD20-1653]    113 s  t 28.7/280.7 us  P 22.8 mm  v 1629 m/s  mass 75%  awake 279450  90.4 ms/step
+    [HS-LD20-1653]    144 s  t 33.7/280.7 us  P 26.2 mm  v 1625 m/s  mass 71%  awake 279451  97.7 ms/step
+    [HS-LD20-1653]    175 s  t 39.2/280.7 us  P 29.6 mm  v 1620 m/s  mass 66%  awake 287769  102.2 ms/step
+    [HS-LD20-1653]    206 s  t 43.7/280.7 us  P 33.9 mm  v 1615 m/s  mass 63%  awake 345282  107.3 ms/step
+    [HS-LD20-1653]    236 s  t 47.5/280.7 us  P 35.7 mm  v 1609 m/s  mass 59%  awake 345559  112.0 ms/step
+    [HS-LD20-1653]    267 s  t 51.5/280.7 us  P 38.1 mm  v 1604 m/s  mass 56%  awake 346772  116.1 ms/step
+    [HS-LD20-1653]    298 s  t 55.5/280.7 us  P 40.6 mm  v 1597 m/s  mass 53%  awake 352477  119.7 ms/step
+    [HS-LD20-1653]    329 s  t 59.8/280.7 us  P 43.0 mm  v 1590 m/s  mass 49%  awake 368070  122.9 ms/step
+    [HS-LD20-1653]    361 s  t 63.0/280.7 us  P 45.2 mm  v 1585 m/s  mass 46%  awake 368539  127.5 ms/step
+    [HS-LD20-1653]    391 s  t 66.6/280.7 us  P 47.6 mm  v 1579 m/s  mass 40%  awake 368923  130.1 ms/step
+    [HS-LD20-1653]    422 s  t 70.5/280.7 us  P 50.1 mm  v 1574 m/s  mass 32%  awake 369208  132.4 ms/step
+    [HS-LD20-1653]    453 s  t 74.2/280.7 us  P 52.1 mm  v 1567 m/s  mass 26%  awake 369222  134.5 ms/step
+    [HS-LD20-1653]    484 s  t 78.4/280.7 us  P 54.6 mm  v 1554 m/s  mass 20%  awake 370602  136.5 ms/step
+    [HS-LD20-1653]    515 s  t 81.7/280.7 us  P 56.2 mm  v 1544 m/s  mass 19%  awake 371391  138.8 ms/step
+    [HS-LD20-1653]    545 s  t 85.4/280.7 us  P 58.5 mm  v 1529 m/s  mass 16%  awake 371715  140.5 ms/step
+    [HS-LD20-1653]    576 s  t 89.3/280.7 us  P 60.1 mm  v 1510 m/s  mass 13%  awake 372429  141.9 ms/step
+    [HS-LD20-1653]    607 s  t 93.6/280.7 us  P 62.2 mm  v 1490 m/s  mass 10%  awake 382252  143.3 ms/step
+    [HS-LD20-1653]    637 s  t 97.5/280.7 us  P 64.2 mm  v 1453 m/s  mass 7%  awake 386501  144.5 ms/step
+    [HS-LD20-1653]    668 s  t 101.0/280.7 us  P 65.9 mm  v 1415 m/s  mass 5%  awake 404186  145.9 ms/step
+    [HS-LD20-1653]    700 s  t 104.7/280.7 us  P 67.0 mm  v 1357 m/s  mass 2%  awake 412611  147.0 ms/step
+    [HS-LD20-1653]    731 s  t 108.0/280.7 us  P 68.1 mm  v 1263 m/s  mass 0%  awake 415157  149.1 ms/step
+    [HS-LD20-1653]    762 s  t 111.5/280.7 us  P 69.5 mm  v 0 m/s  mass 0%  awake 416813  150.6 ms/step
+    [HS-LD20-1653]    792 s  t 115.5/280.7 us  P 70.5 mm  v 0 m/s  mass 0%  awake 420192  151.5 ms/step
+    [HS-LD20-1653]    823 s  t 118.7/280.7 us  P 71.2 mm  v 0 m/s  mass 0%  awake 431129  153.2 ms/step
+    [HS-LD20-1653]    853 s  t 122.8/280.7 us  P 72.4 mm  v 0 m/s  mass 0%  awake 454065  154.2 ms/step
+    [HS-LD20-1653]    883 s  t 126.9/280.7 us  P 73.0 mm  v 0 m/s  mass 0%  awake 456232  155.2 ms/step
+    [HS-LD20-1653]    913 s  t 130.3/280.7 us  P 73.0 mm  v 0 m/s  mass 0%  awake 456423  156.9 ms/step
+    [HS-LD20-1653]    943 s  t 134.0/280.7 us  P 72.8 mm  v 0 m/s  mass 0%  awake 456943  158.3 ms/step
+    -> ok  P exp 108.0 sim 72.7 (-32.7%)  N 6.0 level 22, 480258 particles, 6060 steps, 16.1 min
+[19/50] WO91-LD20-1070 (longrod): WHA rod L/D 20.0, D 6.22 mm, 1070 m/s into RHA BHN 264
+    [WO91-LD20-1070]     20 s  t 13.9/465.3 us  P 7.3 mm  v 1059 m/s  mass 90%  awake 189169  39.5 ms/step
+    [WO91-LD20-1070]     50 s  t 23.6/465.3 us  P 10.6 mm  v 1052 m/s  mass 84%  awake 199917  57.9 ms/step
+    [WO91-LD20-1070]     81 s  t 33.4/465.3 us  P 13.2 mm  v 1044 m/s  mass 78%  awake 199917  65.7 ms/step
+    [WO91-LD20-1070]    111 s  t 43.3/465.3 us  P 15.2 mm  v 1035 m/s  mass 71%  awake 199921  70.0 ms/step
+    [WO91-LD20-1070]    142 s  t 53.0/465.3 us  P 17.0 mm  v 1024 m/s  mass 64%  awake 199921  72.8 ms/step
+    [WO91-LD20-1070]    173 s  t 62.8/465.3 us  P 19.0 mm  v 1014 m/s  mass 57%  awake 199921  74.8 ms/step
+    [WO91-LD20-1070]    203 s  t 72.5/465.3 us  P 20.4 mm  v 1006 m/s  mass 50%  awake 199921  76.4 ms/step
+    [WO91-LD20-1070]    233 s  t 81.8/465.3 us  P 21.3 mm  v 994 m/s  mass 43%  awake 199921  77.5 ms/step
+    [WO91-LD20-1070]    264 s  t 91.3/465.3 us  P 22.7 mm  v 978 m/s  mass 36%  awake 199921  78.4 ms/step
+    [WO91-LD20-1070]    294 s  t 100.7/465.3 us  P 23.9 mm  v 958 m/s  mass 30%  awake 199921  79.2 ms/step
+    [WO91-LD20-1070]    324 s  t 110.0/465.3 us  P 25.1 mm  v 937 m/s  mass 23%  awake 199921  79.8 ms/step
+    [WO91-LD20-1070]    355 s  t 119.5/465.3 us  P 25.8 mm  v 900 m/s  mass 17%  awake 199921  80.4 ms/step
+    [WO91-LD20-1070]    385 s  t 129.1/465.3 us  P 27.1 mm  v 842 m/s  mass 11%  awake 199921  80.9 ms/step
+    [WO91-LD20-1070]    415 s  t 138.1/465.3 us  P 27.6 mm  v 737 m/s  mass 6%  awake 199921  81.6 ms/step
+    [WO91-LD20-1070]    446 s  t 146.6/465.3 us  P 27.8 mm  v 512 m/s  mass 1%  awake 199921  82.4 ms/step
+    [WO91-LD20-1070]    477 s  t 155.3/465.3 us  P 28.0 mm  v 0 m/s  mass 0%  awake 199925  83.3 ms/step
+    -> ok  P exp 38.0 sim 27.9 (-26.5%)  N 6.0 level 22, 203800 particles, 5890 steps, 8.2 min
+[20/50] HS-LD32-1007 (longrod): WHA rod L/D 32.0, D 4.90 mm, 1007 m/s into HzB BHN 255
+    [HS-LD32-1007]     20 s  t 9.5/622.8 us  P 4.9 mm  v 1001 m/s  mass 95%  awake 168478  45.2 ms/step
+    [HS-LD32-1007]     51 s  t 18.7/622.8 us  P 8.0 mm  v 997 m/s  mass 90%  awake 169876  58.0 ms/step
+    [HS-LD32-1007]     82 s  t 27.8/622.8 us  P 9.9 mm  v 992 m/s  mass 85%  awake 169876  62.8 ms/step
+    [HS-LD32-1007]    112 s  t 37.6/622.8 us  P 11.8 mm  v 986 m/s  mass 80%  awake 169876  64.0 ms/step
+    [HS-LD32-1007]    143 s  t 46.7/622.8 us  P 13.0 mm  v 981 m/s  mass 75%  awake 169876  65.7 ms/step
+    [HS-LD32-1007]    173 s  t 55.8/622.8 us  P 14.1 mm  v 975 m/s  mass 70%  awake 169876  66.5 ms/step
+    [HS-LD32-1007]    204 s  t 65.1/622.8 us  P 15.5 mm  v 968 m/s  mass 65%  awake 169876  67.2 ms/step
+    [HS-LD32-1007]    234 s  t 74.1/622.8 us  P 16.4 mm  v 961 m/s  mass 60%  awake 169876  67.7 ms/step
+    [HS-LD32-1007]    265 s  t 83.1/622.8 us  P 17.2 mm  v 955 m/s  mass 55%  awake 169876  68.0 ms/step
+    [HS-LD32-1007]    295 s  t 92.1/622.8 us  P 18.0 mm  v 948 m/s  mass 50%  awake 169876  68.4 ms/step
+    [HS-LD32-1007]    326 s  t 101.3/622.8 us  P 18.6 mm  v 939 m/s  mass 45%  awake 169876  68.8 ms/step
+    [HS-LD32-1007]    356 s  t 109.8/622.8 us  P 19.4 mm  v 929 m/s  mass 40%  awake 169876  69.5 ms/step
+    [HS-LD32-1007]    387 s  t 117.7/622.8 us  P 20.2 mm  v 919 m/s  mass 36%  awake 169876  70.2 ms/step
+    [HS-LD32-1007]    418 s  t 125.9/622.8 us  P 20.8 mm  v 909 m/s  mass 32%  awake 169876  70.9 ms/step
+    [HS-LD32-1007]    448 s  t 135.0/622.8 us  P 21.6 mm  v 894 m/s  mass 27%  awake 169876  71.1 ms/step
+    [HS-LD32-1007]    478 s  t 143.7/622.8 us  P 22.5 mm  v 875 m/s  mass 22%  awake 169876  71.3 ms/step
+    [HS-LD32-1007]    509 s  t 153.0/622.8 us  P 22.8 mm  v 851 m/s  mass 17%  awake 169876  71.4 ms/step
+    [HS-LD32-1007]    539 s  t 161.9/622.8 us  P 23.4 mm  v 815 m/s  mass 13%  awake 169891  71.3 ms/step
+    [HS-LD32-1007]    569 s  t 171.3/622.8 us  P 23.8 mm  v 757 m/s  mass 8%  awake 169891  71.2 ms/step
+    [HS-LD32-1007]    600 s  t 180.7/622.8 us  P 24.1 mm  v 635 m/s  mass 4%  awake 169891  71.2 ms/step
+    [HS-LD32-1007]    630 s  t 190.0/622.8 us  P 24.1 mm  v 349 m/s  mass 1%  awake 169891  71.3 ms/step
+    -> ok  P exp 22.4 sim 24.0 (+6.9%)  N 6.0 level 22, 172036 particles, 9210 steps, 10.9 min
+[21/50] HS-LD32-1590 (longrod): WHA rod L/D 32.0, D 5.10 mm, 1590 m/s into HzB BHN 255
+    [HS-LD32-1590]     20 s  t 10.6/410.6 us  P 9.2 mm  v 1584 m/s  mass 93%  awake 186935  40.1 ms/step
+    [HS-LD32-1590]     51 s  t 17.4/410.6 us  P 14.1 mm  v 1581 m/s  mass 89%  awake 273724  61.4 ms/step
+    [HS-LD32-1590]     82 s  t 23.1/410.6 us  P 17.8 mm  v 1578 m/s  mass 86%  awake 275260  74.2 ms/step
+    [HS-LD32-1590]    113 s  t 28.7/410.6 us  P 21.1 mm  v 1575 m/s  mass 83%  awake 275260  82.1 ms/step
+    [HS-LD32-1590]    143 s  t 33.3/410.6 us  P 25.1 mm  v 1573 m/s  mass 80%  awake 279932  87.8 ms/step
+    [HS-LD32-1590]    173 s  t 38.0/410.6 us  P 27.2 mm  v 1571 m/s  mass 77%  awake 331174  92.2 ms/step
+    [HS-LD32-1590]    203 s  t 43.4/410.6 us  P 30.2 mm  v 1567 m/s  mass 74%  awake 331499  95.0 ms/step
+    [HS-LD32-1590]    234 s  t 48.8/410.6 us  P 33.3 mm  v 1563 m/s  mass 70%  awake 345661  97.6 ms/step
+    [HS-LD32-1590]    265 s  t 53.2/410.6 us  P 36.2 mm  v 1561 m/s  mass 67%  awake 346364  100.0 ms/step
+    [HS-LD32-1590]    296 s  t 57.6/410.6 us  P 38.8 mm  v 1559 m/s  mass 62%  awake 346418  102.7 ms/step
+    [HS-LD32-1590]    327 s  t 61.9/410.6 us  P 40.9 mm  v 1558 m/s  mass 57%  awake 346424  105.4 ms/step
+    [HS-LD32-1590]    357 s  t 66.2/410.6 us  P 43.2 mm  v 1555 m/s  mass 54%  awake 346424  107.8 ms/step
+    [HS-LD32-1590]    388 s  t 70.8/410.6 us  P 46.2 mm  v 1552 m/s  mass 52%  awake 346777  109.7 ms/step
+    [HS-LD32-1590]    420 s  t 75.5/410.6 us  P 48.6 mm  v 1550 m/s  mass 49%  awake 348646  111.1 ms/step
+    [HS-LD32-1590]    450 s  t 80.2/410.6 us  P 50.3 mm  v 1546 m/s  mass 47%  awake 364785  112.2 ms/step
+    [HS-LD32-1590]    480 s  t 84.5/410.6 us  P 52.3 mm  v 1543 m/s  mass 44%  awake 378514  113.8 ms/step
+    [HS-LD32-1590]    510 s  t 88.7/410.6 us  P 54.6 mm  v 1539 m/s  mass 40%  awake 379847  115.0 ms/step
+    [HS-LD32-1590]    541 s  t 93.0/410.6 us  P 56.5 mm  v 1536 m/s  mass 37%  awake 380501  116.0 ms/step
+    [HS-LD32-1590]    572 s  t 97.5/410.6 us  P 58.8 mm  v 1530 m/s  mass 34%  awake 386776  117.0 ms/step
+    [HS-LD32-1590]    602 s  t 101.5/410.6 us  P 60.3 mm  v 1524 m/s  mass 32%  awake 398030  118.3 ms/step
+    [HS-LD32-1590]    632 s  t 105.2/410.6 us  P 62.0 mm  v 1521 m/s  mass 30%  awake 420216  119.7 ms/step
+    [HS-LD32-1590]    662 s  t 109.2/410.6 us  P 63.5 mm  v 1515 m/s  mass 28%  awake 425546  121.1 ms/step
+    [HS-LD32-1590]    693 s  t 112.8/410.6 us  P 65.0 mm  v 1509 m/s  mass 25%  awake 426422  122.5 ms/step
+    [HS-LD32-1590]    724 s  t 116.7/410.6 us  P 67.5 mm  v 1502 m/s  mass 23%  awake 434861  123.5 ms/step
+    [HS-LD32-1590]    756 s  t 120.0/410.6 us  P 68.8 mm  v 1496 m/s  mass 20%  awake 456362  125.3 ms/step
+    [HS-LD32-1590]    787 s  t 123.3/410.6 us  P 69.9 mm  v 1486 m/s  mass 17%  awake 464817  127.3 ms/step
+    [HS-LD32-1590]    817 s  t 126.7/410.6 us  P 71.2 mm  v 1478 m/s  mass 15%  awake 468212  128.9 ms/step
+    [HS-LD32-1590]    848 s  t 130.1/410.6 us  P 72.6 mm  v 1465 m/s  mass 13%  awake 471570  130.1 ms/step
+    [HS-LD32-1590]    879 s  t 133.1/410.6 us  P 74.2 mm  v 1458 m/s  mass 10%  awake 480861  131.2 ms/step
+    [HS-LD32-1590]    910 s  t 136.6/410.6 us  P 76.4 mm  v 1440 m/s  mass 8%  awake 491260  132.4 ms/step
+    [HS-LD32-1590]    942 s  t 140.4/410.6 us  P 77.5 mm  v 1414 m/s  mass 7%  awake 498837  133.8 ms/step
+    [HS-LD32-1590]    973 s  t 143.8/410.6 us  P 79.0 mm  v 1378 m/s  mass 5%  awake 503882  135.2 ms/step
+    [HS-LD32-1590]   1005 s  t 147.1/410.6 us  P 80.3 mm  v 1327 m/s  mass 3%  awake 509934  136.3 ms/step
+    [HS-LD32-1590]   1035 s  t 150.5/410.6 us  P 81.6 mm  v 1266 m/s  mass 1%  awake 512332  137.3 ms/step
+    [HS-LD32-1590]   1066 s  t 153.9/410.6 us  P 82.5 mm  v 0 m/s  mass 0%  awake 514648  138.7 ms/step
+    [HS-LD32-1590]   1097 s  t 157.1/410.6 us  P 83.5 mm  v 0 m/s  mass 0%  awake 515584  139.9 ms/step
+    [HS-LD32-1590]   1128 s  t 160.4/410.6 us  P 84.3 mm  v 0 m/s  mass 0%  awake 517010  141.0 ms/step
+    [HS-LD32-1590]   1159 s  t 163.0/410.6 us  P 84.9 mm  v 0 m/s  mass 0%  awake 522272  142.8 ms/step
+    [HS-LD32-1590]   1190 s  t 166.2/410.6 us  P 85.5 mm  v 0 m/s  mass 0%  awake 523865  144.1 ms/step
+    [HS-LD32-1590]   1220 s  t 169.8/410.6 us  P 85.6 mm  v 0 m/s  mass 0%  awake 524139  144.9 ms/step
+    [HS-LD32-1590]   1252 s  t 173.4/410.6 us  P 85.5 mm  v 0 m/s  mass 0%  awake 524227  146.1 ms/step
+    [HS-LD32-1590]   1283 s  t 176.5/410.6 us  P 85.4 mm  v 0 m/s  mass 0%  awake 524247  147.5 ms/step
+    [HS-LD32-1590]   1314 s  t 179.4/410.6 us  P 85.2 mm  v 0 m/s  mass 0%  awake 524299  149.0 ms/step
+    -> ok  P exp 108.1 sim 85.1 (-21.3%)  N 6.0 level 22, 538766 particles, 8940 steps, 22.4 min
+[22/50] hug_fe_alpha_pt_01 (hugoniot): Iron, high-purity polycrystalline; ALPHA branch symmetric impact at 196 m/s (up = 98 m/s)
+    -> ok  Us exp 4650 sim 4713 (+1.4%)  N 11.0 level 21, 61802 particles, 86 steps, 2 s
+[23/50] hug_fe_alpha_pt_02 (hugoniot): Iron, high-purity polycrystalline; ALPHA branch symmetric impact at 298 m/s (up = 149 m/s)
+    -> ok  Us exp 4710 sim 4728 (+0.4%)  N 11.0 level 21, 61802 particles, 88 steps, 2 s
+[24/50] hug_fe_alpha_pt_03 (hugoniot): Iron, high-purity polycrystalline; ALPHA branch symmetric impact at 396 m/s (up = 198 m/s)
+    -> ok  Us exp 4780 sim 4774 (-0.1%)  N 11.0 level 21, 61802 particles, 89 steps, 2 s
+[25/50] hug_cu_pt_01 (hugoniot): Copper (Marsh 'COPPER') symmetric impact at 420 m/s (up = 210 m/s)
+    -> ok  Us exp 4314 sim 4223 (-2.1%)  N 11.0 level 21, 61802 particles, 88 steps, 3 s
+[26/50] hug_ss304_pt_01 (hugoniot): Stainless steel AISI 304 (Marsh 'STEEL, 304') symmetric impact at 464 m/s (up = 232 m/s)
+    -> ok  Us exp 4925 sim 4857 (-1.4%)  N 11.0 level 21, 61802 particles, 88 steps, 2 s
+[27/50] hug_al2024_pt_01 (hugoniot): Aluminium alloy 2024 (Marsh 'ALUMINUM, 2024') symmetric impact at 556 m/s (up = 278 m/s)
+    -> ok  Us exp 5811 sim 5583 (-3.9%)  N 11.0 level 21, 61802 particles, 86 steps, 2 s
+[28/50] hug_w_pt_01 (hugoniot): Tungsten, pure (Marsh 'TUNGSTEN, rho0 = 19.2 g/cm3') symmetric impact at 632 m/s (up = 316 m/s)
+    -> ok  Us exp 4434 sim 4356 (-1.8%)  N 11.0 level 21, 61802 particles, 94 steps, 3 s
+[29/50] hug_al6061_pt_01 (hugoniot): Aluminium alloy 6061 (Marsh 'ALUMINUM, 6061') symmetric impact at 884 m/s (up = 442 m/s)
+    -> ok  Us exp 5928 sim 5830 (-1.7%)  N 11.0 level 21, 61802 particles, 94 steps, 2 s
+[30/50] hug_fe_pt_02 (hugoniot): Iron, pure (Marsh 'IRON') symmetric impact at 1990 m/s (up = 995 m/s)
+    -> ok  Us exp 5443 sim 5179 (-4.9%)  N 11.0 level 21, 61802 particles, 245 steps, 8 s
+[31/50] hug_cu_pt_02 (hugoniot): Copper (Marsh 'COPPER') symmetric impact at 2016 m/s (up = 1008 m/s)
+    -> ok  Us exp 5442 sim 3995 (-26.6%)  N 11.0 level 21, 61802 particles, 306 steps, 11 s
+[32/50] hug_w_pt_02 (hugoniot): Tungsten, pure (Marsh 'TUNGSTEN, rho0 = 19.2 g/cm3') symmetric impact at 2312 m/s (up = 1156 m/s)
+    -> ok  Us exp 5422 sim 3405 (-37.2%)  N 11.0 level 21, 61802 particles, 206 steps, 6 s
+[33/50] hug_ss304_pt_02 (hugoniot): Stainless steel AISI 304 (Marsh 'STEEL, 304') symmetric impact at 2818 m/s (up = 1409 m/s)
+    -> ok  Us exp 6732 sim 4090 (-39.2%)  N 11.0 level 21, 61802 particles, 222 steps, 6 s
+[34/50] hug_al6061_pt_02 (hugoniot): Aluminium alloy 6061 (Marsh 'ALUMINUM, 6061') symmetric impact at 3482 m/s (up = 1741 m/s)
+    -> ok  Us exp 7655 sim 4877 (-36.3%)  N 11.0 level 21, 61802 particles, 235 steps, 7 s
+[35/50] hug_al2024_pt_02 (hugoniot): Aluminium alloy 2024 (Marsh 'ALUMINUM, 2024') symmetric impact at 4190 m/s (up = 2095 m/s)
+    -> ok  Us exp 8114 sim 5876 (-27.6%)  N 11.0 level 21, 61802 particles, 236 steps, 7 s
+[36/50] spall_cu_06 (spall): copper (grade not stated) flyer 1.40 mm -> OFHC copper, 99.999% pure, fully annealed in vacuum 850 C / 1 h, mean grain size ~100 um target 4.00 mm at 88 m/s
+    -> ok  spall exp 1.21 sim 1.06 (-12.4%)  N 15.0 level 20, 127220 particles, 290 steps, 12 s
+[37/50] spall_cu_08 (spall): copper (grade not stated) flyer 1.40 mm -> OFHC copper, 99.999% pure, fully annealed in vacuum 850 C / 1 h, mean grain size ~100 um target 4.00 mm at 140 m/s
+    -> ok  spall exp 1.45 sim 1.13 (-21.9%)  N 15.0 level 20, 127220 particles, 289 steps, 13 s
+[38/50] spall_hy100_03 (spall): 1020 steel flyer 3.00 mm -> HY-100 steel (heat treatment and hardness not stated in source); measured HEL 1.55+/-0.03 GPa target 6.00 mm at 180 m/s
+    -> ok  spall exp 2.70 sim 3.81 (+40.9%)  N 15.0 level 21, 139942 particles, 385 steps, 17 s
+[39/50] spall_hy100_02 (spall): 1020 steel flyer 3.00 mm -> HY-100 steel (heat treatment and hardness not stated in source); measured HEL 1.55+/-0.03 GPa target 6.00 mm at 200 m/s
+    -> ok  spall exp 2.80 sim 4.03 (+43.9%)  N 15.0 level 21, 139942 particles, 386 steps, 18 s
+[40/50] spall_hy100_01 (spall): 1020 steel flyer 3.00 mm -> HY-100 steel (heat treatment and hardness not stated in source); measured HEL 1.55+/-0.03 GPa target 6.00 mm at 355 m/s
+    -> ok  spall exp 3.10 sim 3.45 (+11.1%)  N 15.0 level 21, 139942 particles, 396 steps, 19 s
+[41/50] spall_4340_01 (spall): steel, like material (4340 assumed; see notes) flyer 2.00 mm -> AISI 4340 steel, vacuum remelted, Rockwell C30+/-2 (same material as Bless & Barber 1979) target 4.00 mm at 356 m/s
+    -> ok  spall exp 4.55 sim 2.96 (-34.9%)  N 15.0 level 20, 139942 particles, 395 steps, 20 s
+[42/50] spall_rha_01 (spall): steel, like material (RHA assumed; see notes) flyer 2.00 mm -> RHA rolled homogeneous armor (MIL-S-12360C), Rockwell C33, supplied as 11 mm thick plate target 5.00 mm at 380 m/s
+    -> ok  spall exp 4.81 sim 3.02 (-37.3%)  N 15.0 level 20, 127220 particles, 311 steps, 15 s
+[43/50] spall_4340_02 (spall): steel, like material (4340 assumed; see notes) flyer 2.00 mm -> AISI 4340 steel, vacuum remelted, Rockwell C30+/-2 (same material as Bless & Barber 1979) target 4.00 mm at 408 m/s
+    -> ok  spall exp 5.06 sim 3.10 (-38.7%)  N 15.0 level 20, 139942 particles, 401 steps, 21 s
+[44/50] spall_rha_02 (spall): steel, like material (RHA assumed; see notes) flyer 2.00 mm -> RHA rolled homogeneous armor (MIL-S-12360C), Rockwell C33, supplied as 11 mm thick plate target 5.00 mm at 535 m/s
+    -> ok  spall exp 4.51 sim 3.24 (-28.3%)  N 15.0 level 20, 127220 particles, 317 steps, 15 s
+[45/50] spall_rha_03 (spall): steel, like material (RHA assumed; see notes) flyer 2.00 mm -> RHA rolled homogeneous armor (MIL-S-12360C), Rockwell C33, supplied as 11 mm thick plate target 4.00 mm at 771 m/s
+    -> ok  spall exp 5.38 sim 2.81 (-47.7%)  N 15.0 level 20, 139942 particles, 457 steps, 25 s
+[46/50] spall_4340_03 (spall): steel, like material (4340 assumed; see notes) flyer 2.00 mm -> AISI 4340 steel, vacuum remelted, Rockwell C30+/-2 (same material as Bless & Barber 1979) target 4.00 mm at 854 m/s
+    -> ok  spall exp 4.03 sim 3.07 (-23.9%)  N 15.0 level 20, 139942 particles, 456 steps, 26 s
+[47/50] FCT93-14 (concrete): 4340 steel ogive CRH 2.0, D 26.9 mm, 0.906 kg at 277 m/s into 35.2 MPa concrete
+    [FCT93-14]     20 s  t 315.0/3122.7 us  P 61.8 mm  v 189 m/s  mass 100%  awake 37977  13.9 ms/step
+    [FCT93-14]     50 s  t 617.1/3122.7 us  P 111.1 mm  v 141 m/s  mass 100%  awake 43986  17.7 ms/step
+    [FCT93-14]     81 s  t 900.0/3122.7 us  P 147.3 mm  v 116 m/s  mass 100%  awake 46873  19.4 ms/step
+    [FCT93-14]    111 s  t 1182.9/3122.7 us  P 177.5 mm  v 99 m/s  mass 100%  awake 48226  20.3 ms/step
+    [FCT93-14]    141 s  t 1463.8/3122.7 us  P 203.7 mm  v 88 m/s  mass 100%  awake 49074  20.9 ms/step
+    [FCT93-14]    171 s  t 1742.5/3122.7 us  P 227.2 mm  v 82 m/s  mass 100%  awake 50061  21.3 ms/step
+    [FCT93-14]    201 s  t 2019.0/3122.7 us  P 248.9 mm  v 75 m/s  mass 100%  awake 50823  21.7 ms/step
+    [FCT93-14]    231 s  t 2293.4/3122.7 us  P 269.1 mm  v 72 m/s  mass 100%  awake 51549  21.9 ms/step
+    [FCT93-14]    261 s  t 2543.8/3122.7 us  P 286.8 mm  v 69 m/s  mass 100%  awake 51977  22.4 ms/step
+    [FCT93-14]    291 s  t 2811.7/3122.7 us  P 305.0 mm  v 67 m/s  mass 100%  awake 52502  22.6 ms/step
+    [FCT93-14]    321 s  t 3077.4/3122.7 us  P 322.6 mm  v 66 m/s  mass 100%  awake 52808  22.7 ms/step
+    -> stopped at time cap  DOP exp 173.0 sim 325.6 (+88.2%)  N 4.0 level 25, 95453 particles, 14349 steps, 5.4 min
+[48/50] FFHB96-LROD-2 (concrete): 4340 steel ogive CRH 3.0, D 30.5 mm, 1.608 kg at 405 m/s into 51.0 MPa concrete
+    [FFHB96-LROD-2]     20 s  t 318.2/4567.9 us  P 92.9 mm  v 312 m/s  mass 100%  awake 42211  15.5 ms/step
+    [FFHB96-LROD-2]     50 s  t 588.6/4567.9 us  P 166.9 mm  v 241 m/s  mass 100%  awake 55772  20.9 ms/step
+    [FFHB96-LROD-2]     80 s  t 837.5/4567.9 us  P 220.5 mm  v 192 m/s  mass 100%  awake 61893  23.4 ms/step
+    [FFHB96-LROD-2]    110 s  t 1076.9/4567.9 us  P 261.9 mm  v 156 m/s  mass 100%  awake 66465  25.0 ms/step
+    [FFHB96-LROD-2]    140 s  t 1306.7/4567.9 us  P 294.6 mm  v 131 m/s  mass 100%  awake 69555  26.2 ms/step
+    [FFHB96-LROD-2]    171 s  t 1531.7/4567.9 us  P 321.7 mm  v 112 m/s  mass 100%  awake 71010  27.2 ms/step
+    [FFHB96-LROD-2]    201 s  t 1756.8/4567.9 us  P 344.7 mm  v 95 m/s  mass 100%  awake 72110  27.9 ms/step
+    [FFHB96-LROD-2]    231 s  t 1984.5/4567.9 us  P 364.7 mm  v 82 m/s  mass 100%  awake 72945  28.4 ms/step
+    [FFHB96-LROD-2]    261 s  t 2207.3/4567.9 us  P 381.6 mm  v 71 m/s  mass 100%  awake 73426  28.9 ms/step
+    [FFHB96-LROD-2]    291 s  t 2430.2/4567.9 us  P 396.2 mm  v 61 m/s  mass 100%  awake 73795  29.3 ms/step
+    [FFHB96-LROD-2]    321 s  t 2653.1/4567.9 us  P 408.8 mm  v 53 m/s  mass 100%  awake 74324  29.6 ms/step
+    [FFHB96-LROD-2]    352 s  t 2878.4/4567.9 us  P 419.8 mm  v 46 m/s  mass 100%  awake 74447  29.9 ms/step
+    [FFHB96-LROD-2]    382 s  t 3098.9/4567.9 us  P 429.1 mm  v 39 m/s  mass 100%  awake 74537  30.1 ms/step
+    [FFHB96-LROD-2]    412 s  t 3319.4/4567.9 us  P 437.0 mm  v 34 m/s  mass 100%  awake 74591  30.4 ms/step
+    [FFHB96-LROD-2]    442 s  t 3540.0/4567.9 us  P 443.9 mm  v 30 m/s  mass 100%  awake 74633  30.6 ms/step
+    [FFHB96-LROD-2]    472 s  t 3765.4/4567.9 us  P 450.1 mm  v 27 m/s  mass 100%  awake 74648  30.7 ms/step
+    [FFHB96-LROD-2]    502 s  t 3988.5/4567.9 us  P 455.7 mm  v 24 m/s  mass 100%  awake 74663  30.8 ms/step
+    [FFHB96-LROD-2]    533 s  t 4211.5/4567.9 us  P 460.7 mm  v 22 m/s  mass 100%  awake 74676  31.0 ms/step
+    [FFHB96-LROD-2]    563 s  t 4437.0/4567.9 us  P 465.2 mm  v 20 m/s  mass 100%  awake 74684  31.1 ms/step
+    -> stopped at time cap  DOP exp 370.0 sim 467.8 (+26.4%)  N 4.0 level 25, 149279 particles, 18665 steps, 9.7 min
+[49/50] LWL96-150 (ceramic): WHA rod L/D 15.0, D 5.00 mm, 1488 m/s into Al2O3 (unconfined Al2O3 cylinder dia 50 mm x 40.1 mm glued to steel backing dia 100 mm x 100 mm (SIS 2541-03; 317 HV0.1); no cover plate)
+    [LWL96-150]     20 s  t 6.7/201.6 us  P 5.3 mm  v 1478 m/s  mass 89%  awake 189154  46.5 ms/step
+    [LWL96-150]     51 s  t 11.1/201.6 us  P 8.7 mm  v 1473 m/s  mass 85%  awake 267479  68.9 ms/step
+    [LWL96-150]     82 s  t 14.8/201.6 us  P 11.7 mm  v 1469 m/s  mass 81%  awake 327110  82.6 ms/step
+    [LWL96-150]    112 s  t 18.0/201.6 us  P 13.8 mm  v 1465 m/s  mass 78%  awake 343192  92.6 ms/step
+    [LWL96-150]    143 s  t 21.2/201.6 us  P 16.4 mm  v 1461 m/s  mass 75%  awake 343192  99.7 ms/step
+    [LWL96-150]    173 s  t 24.4/201.6 us  P 19.1 mm  v 1456 m/s  mass 72%  awake 343192  104.8 ms/step
+    [LWL96-150]    204 s  t 27.6/201.6 us  P 21.8 mm  v 1451 m/s  mass 69%  awake 343192  108.8 ms/step
+    [LWL96-150]    234 s  t 30.8/201.6 us  P 24.5 mm  v 1445 m/s  mass 67%  awake 343192  111.9 ms/step
+    [LWL96-150]    265 s  t 34.0/201.6 us  P 27.3 mm  v 1440 m/s  mass 65%  awake 343213  114.5 ms/step
+    [LWL96-150]    295 s  t 37.3/201.6 us  P 30.2 mm  v 1433 m/s  mass 63%  awake 343217  116.3 ms/step
+    [LWL96-150]    327 s  t 40.8/201.6 us  P 33.0 mm  v 1427 m/s  mass 60%  awake 343217  117.4 ms/step
+    [LWL96-150]    358 s  t 44.4/201.6 us  P 35.7 mm  v 1420 m/s  mass 57%  awake 343217  118.0 ms/step
+    [LWL96-150]    388 s  t 47.9/201.6 us  P 38.2 mm  v 1411 m/s  mass 54%  awake 343217  118.7 ms/step
+    [LWL96-150]    418 s  t 51.2/201.6 us  P 40.2 mm  v 1403 m/s  mass 50%  awake 343217  119.5 ms/step
+    [LWL96-150]    449 s  t 54.5/201.6 us  P 42.1 mm  v 1394 m/s  mass 46%  awake 343217  120.3 ms/step
+    [LWL96-150]    480 s  t 58.0/201.6 us  P 44.1 mm  v 1384 m/s  mass 43%  awake 343217  120.9 ms/step
+    [LWL96-150]    510 s  t 61.5/201.6 us  P 46.0 mm  v 1374 m/s  mass 38%  awake 343217  121.2 ms/step
+    [LWL96-150]    542 s  t 64.8/201.6 us  P 48.6 mm  v 1362 m/s  mass 35%  awake 343217  122.0 ms/step
+    [LWL96-150]    572 s  t 67.9/201.6 us  P 49.5 mm  v 1349 m/s  mass 31%  awake 343217  122.9 ms/step
+    [LWL96-150]    603 s  t 70.9/201.6 us  P 50.6 mm  v 1336 m/s  mass 27%  awake 343217  124.1 ms/step
+    [LWL96-150]    633 s  t 73.8/201.6 us  P 52.0 mm  v 1320 m/s  mass 24%  awake 343217  125.2 ms/step
+    [LWL96-150]    664 s  t 76.4/201.6 us  P 53.0 mm  v 1302 m/s  mass 21%  awake 343217  126.7 ms/step
+    [LWL96-150]    695 s  t 78.6/201.6 us  P 54.1 mm  v 1285 m/s  mass 19%  awake 343217  129.0 ms/step
+    [LWL96-150]    727 s  t 81.2/201.6 us  P 55.3 mm  v 1262 m/s  mass 15%  awake 343217  130.4 ms/step
+    [LWL96-150]    757 s  t 83.8/201.6 us  P 56.5 mm  v 1228 m/s  mass 12%  awake 343217  131.7 ms/step
+    [LWL96-150]    788 s  t 86.9/201.6 us  P 57.7 mm  v 1183 m/s  mass 9%  awake 343217  132.2 ms/step
+    [LWL96-150]    818 s  t 89.8/201.6 us  P 58.9 mm  v 1094 m/s  mass 6%  awake 343217  132.9 ms/step
+    [LWL96-150]    850 s  t 92.7/201.6 us  P 59.9 mm  v 946 m/s  mass 3%  awake 343217  133.6 ms/step
+    [LWL96-150]    881 s  t 95.2/201.6 us  P 60.8 mm  v 752 m/s  mass 1%  awake 343217  134.9 ms/step
+    [LWL96-150]    911 s  t 97.8/201.6 us  P 61.5 mm  v 475 m/s  mass 0%  awake 343217  135.8 ms/step
+    [LWL96-150]    943 s  t 100.4/201.6 us  P 62.0 mm  v 0 m/s  mass 0%  awake 343217  136.8 ms/step

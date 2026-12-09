@@ -1,0 +1,18 @@
+# Johnson-Cook strength constants: Johnson & Cook (1983), Table 1 ('Constitutive Constants for the Various Materials').
+# Every value was read from the page image of the archive.org scan of the paper. The OCR text layer is garbled, so it was not used.
+# Model (JC1983): sigma = [A + B*eps^n] * [1 + C*ln(epsdot*)] * [1 - T*^m], with epsdot* = epsdot/epsdot0 and epsdot0 = 1.0 /s.
+# JC1983 calls T* the 'homologous temperature' and does not define the room temperature in the text read here.
+# Hardness is Rockwell (scale letter + number) as printed. Density, specific heat and melting temperature are the 'Description' columns of Table 1.
+material,density_kgm3,A_MPa,B_MPa,n,C,m,Tmelt_K,cp_JkgK,hardness,source,notes
+OFHC copper,8960,90,292,0.31,0.025,1.09,1356,383,Rockwell F-30,JC1983,"Constants from torsion and tension tests, with m from Hopkinson-bar tests at elevated temperature."
+Cartridge brass,8520,112,505,0.42,0.009,1.68,1189,385,Rockwell F-67,JC1983,
+Nickel 200,8900,163,648,0.33,0.006,1.44,1726,446,Rockwell F-79,JC1983,
+Armco iron,7890,175,380,0.32,0.060,0.55,1811,452,Rockwell F-72,JC1983,
+Carpenter electrical iron,7890,290,339,0.40,0.055,0.55,1811,452,Rockwell F-83,JC1983,"No Hopkinson-bar tests: JC1983 assumes the thermal softening is the same as Armco iron."
+1006 steel,7890,350,275,0.36,0.022,1.00,1811,452,Rockwell F-94,JC1983,"Hopkinson-bar thermal-softening data were anomalous, so JC1983 assumes m = 1.00 (linear) and takes the other constants from torsion data only."
+2024-T351 aluminum,2770,265,426,0.34,0.015,1.00,775,875,Rockwell B-75,JC1983,"From torsion data only (JC1983 ref. 4), with linear thermal softening (m = 1.00) assumed."
+7039 aluminum,2770,337,343,0.41,0.010,1.00,877,875,Rockwell B-76,JC1983,"From torsion data only, with m = 1.00 assumed."
+4340 steel,7830,792,510,0.26,0.014,1.03,1793,477,Rockwell C-30,JC1983,"Constants from torsion and tension tests, with m from Hopkinson-bar tests."
+S-7 tool steel,7750,1539,477,0.18,0.012,1.00,1763,477,Rockwell C-50,JC1983,"From torsion data only, with m = 1.00 assumed."
+tungsten alloy,17000,1506,177,0.12,0.016,1.00,1723,134,Rockwell C-47,JC1983,"Table label 'TUNGSTEN ALLOY (.07Ni, .03Fe)', i.e. W with 7% Ni and 3% Fe (90W-7Ni-3Fe; composition basis assumed to be weight fraction, which the table does not state). From torsion data only, with m = 1.00 assumed. Tmelt 1723 K is the tabulated value, not the melting point of pure W."
+DU-0.75Ti,18600,1079,1120,0.25,0.007,1.00,1473,117,Rockwell C-45,JC1983,"Depleted uranium with 0.75% Ti (table label 'DU-.75Ti'). From torsion data only, with m = 1.00 assumed."

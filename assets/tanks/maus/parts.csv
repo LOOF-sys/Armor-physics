@@ -1,0 +1,132 @@
+object,category,label
+Engine_Crankcase_MB509,Internals,MB 509 engine crankcase
+Engine_CylBank_L,Internals,MB 509 cylinder bank left
+Engine_CylBank_R,Internals,MB 509 cylinder bank right
+Radiator_L,Internals,Radiator left (copper core)
+Radiator_R,Internals,Radiator right (copper core)
+FuelTank_L_Gasoline,Internals,Fuel left (gasoline 1325 l)
+FuelTank_R_Gasoline,Internals,Fuel right (gasoline 1325 l)
+Generator1_Core,Internals,Generator 1 rotor/stator iron
+Generator1_Windings,Internals,Generator 1 copper windings
+Generator1_Housing,Internals,Generator 1 housing
+Generator2_Core,Internals,Generator 2 rotor/stator iron
+Generator2_Windings,Internals,Generator 2 copper windings
+Generator2_Housing,Internals,Generator 2 housing
+Transmission_ReductionGear,Internals,Reduction gear / transmission
+TractionMotor_L_Core,Internals,Traction motor left iron
+TractionMotor_L_Windings,Internals,Traction motor left copper windings
+TractionMotor_L_Housing,Internals,Traction motor left housing
+TractionMotor_R_Core,Internals,Traction motor right iron
+TractionMotor_R_Windings,Internals,Traction motor right copper windings
+TractionMotor_R_Housing,Internals,Traction motor right housing
+AmmoHull_L,Internals,Ammunition stowage hull left (metal only)
+AmmoTurret_L,Internals,Ammunition stowage turret left (metal only)
+AmmoHull_R,Internals,Ammunition stowage hull right (metal only)
+AmmoTurret_R,Internals,Ammunition stowage turret right (metal only)
+Bulkhead_DriverEngine_20mm,Internals,Bulkhead driver/engine compartment 20 mm
+Bulkhead_EngineFighting_20mm,Internals,Bulkhead engine/fighting compartment 20 mm
+Bulkhead_FightingMotor_20mm,Internals,Bulkhead fighting/motor compartment 20 mm
+Track_L,Running gear,Track left (1100 mm wide)
+RoadWheel_L01,Running gear,Road wheel pair left 1 (outer row)
+RoadWheel_L02,Running gear,Road wheel pair left 2 (inner row)
+RoadWheel_L03,Running gear,Road wheel pair left 3 (outer row)
+RoadWheel_L04,Running gear,Road wheel pair left 4 (inner row)
+RoadWheel_L05,Running gear,Road wheel pair left 5 (outer row)
+RoadWheel_L06,Running gear,Road wheel pair left 6 (inner row)
+RoadWheel_L07,Running gear,Road wheel pair left 7 (outer row)
+RoadWheel_L08,Running gear,Road wheel pair left 8 (inner row)
+RoadWheel_L09,Running gear,Road wheel pair left 9 (outer row)
+RoadWheel_L10,Running gear,Road wheel pair left 10 (inner row)
+RoadWheel_L11,Running gear,Road wheel pair left 11 (outer row)
+RoadWheel_L12,Running gear,Road wheel pair left 12 (inner row)
+BogieBeam_L1,Running gear,Bogie beam left 1 (volute-spring unit)
+BogieBeam_L2,Running gear,Bogie beam left 2 (volute-spring unit)
+BogieBeam_L3,Running gear,Bogie beam left 3 (volute-spring unit)
+BogieBeam_L4,Running gear,Bogie beam left 4 (volute-spring unit)
+BogieBeam_L5,Running gear,Bogie beam left 5 (volute-spring unit)
+BogieBeam_L6,Running gear,Bogie beam left 6 (volute-spring unit)
+ReturnRoller_L01,Running gear,Return roller left 1
+ReturnRoller_L02,Running gear,Return roller left 2
+ReturnRoller_L03,Running gear,Return roller left 3
+ReturnRoller_L04,Running gear,Return roller left 4
+ReturnRoller_L05,Running gear,Return roller left 5
+ReturnRoller_L06,Running gear,Return roller left 6
+ReturnRoller_L07,Running gear,Return roller left 7
+ReturnRoller_L08,Running gear,Return roller left 8
+ReturnRoller_L09,Running gear,Return roller left 9
+ReturnRoller_L10,Running gear,Return roller left 10
+ReturnRoller_L11,Running gear,Return roller left 11
+ReturnRoller_L12,Running gear,Return roller left 12
+Idler_L,Running gear,Idler left (front)
+Sprocket_L,Running gear,Drive sprocket left (rear)
+FinalDrive_L,Running gear,Final drive housing left
+Track_R,Running gear,Track right (1100 mm wide)
+RoadWheel_R01,Running gear,Road wheel pair right 1 (outer row)
+RoadWheel_R02,Running gear,Road wheel pair right 2 (inner row)
+RoadWheel_R03,Running gear,Road wheel pair right 3 (outer row)
+RoadWheel_R04,Running gear,Road wheel pair right 4 (inner row)
+RoadWheel_R05,Running gear,Road wheel pair right 5 (outer row)
+RoadWheel_R06,Running gear,Road wheel pair right 6 (inner row)
+RoadWheel_R07,Running gear,Road wheel pair right 7 (outer row)
+RoadWheel_R08,Running gear,Road wheel pair right 8 (inner row)
+RoadWheel_R09,Running gear,Road wheel pair right 9 (outer row)
+RoadWheel_R10,Running gear,Road wheel pair right 10 (inner row)
+RoadWheel_R11,Running gear,Road wheel pair right 11 (outer row)
+RoadWheel_R12,Running gear,Road wheel pair right 12 (inner row)
+BogieBeam_R1,Running gear,Bogie beam right 1 (volute-spring unit)
+BogieBeam_R2,Running gear,Bogie beam right 2 (volute-spring unit)
+BogieBeam_R3,Running gear,Bogie beam right 3 (volute-spring unit)
+BogieBeam_R4,Running gear,Bogie beam right 4 (volute-spring unit)
+BogieBeam_R5,Running gear,Bogie beam right 5 (volute-spring unit)
+BogieBeam_R6,Running gear,Bogie beam right 6 (volute-spring unit)
+ReturnRoller_R01,Running gear,Return roller right 1
+ReturnRoller_R02,Running gear,Return roller right 2
+ReturnRoller_R03,Running gear,Return roller right 3
+ReturnRoller_R04,Running gear,Return roller right 4
+ReturnRoller_R05,Running gear,Return roller right 5
+ReturnRoller_R06,Running gear,Return roller right 6
+ReturnRoller_R07,Running gear,Return roller right 7
+ReturnRoller_R08,Running gear,Return roller right 8
+ReturnRoller_R09,Running gear,Return roller right 9
+ReturnRoller_R10,Running gear,Return roller right 10
+ReturnRoller_R11,Running gear,Return roller right 11
+ReturnRoller_R12,Running gear,Return roller right 12
+Idler_R,Running gear,Idler right (front)
+Sprocket_R,Running gear,Drive sprocket right (rear)
+FinalDrive_R,Running gear,Final drive housing right
+FloorFront_100mm,Hull armour,Floor front 100 mm
+FloorRear_50mm,Hull armour,Floor middle and rear 50 mm
+HullSideInner_L_80mm,Hull armour,Inner hull side left 80 mm (behind the running gear)
+HullSponsonFloor_L_50mm,Hull armour,Sponson floor left 50 mm (over the track)
+HullSkirt_L_100mm,Hull armour,Lower side skirt left 100 mm
+HullSideUpper_L_180mm,Hull armour,Upper hull side left 180 mm
+HullTrackGuard_L_100mm_10deg,Hull armour,Front track guard left 100 mm @ 10°
+HullNoseCheek_L_80mm,Hull armour,Nose cheek plate left 80 mm (closes LFP/track guard)
+HullRearSponson_L_150mm_30deg,Hull armour,Lower rear plate left sponson 150 mm @ 30°
+HullSideInner_R_80mm,Hull armour,Inner hull side right 80 mm (behind the running gear)
+HullSponsonFloor_R_50mm,Hull armour,Sponson floor right 50 mm (over the track)
+HullSkirt_R_100mm,Hull armour,Lower side skirt right 100 mm
+HullSideUpper_R_180mm,Hull armour,Upper hull side right 180 mm
+HullTrackGuard_R_100mm_10deg,Hull armour,Front track guard right 100 mm @ 10°
+HullNoseCheek_R_80mm,Hull armour,Nose cheek plate right 80 mm (closes LFP/track guard)
+HullRearSponson_R_150mm_30deg,Hull armour,Lower rear plate right sponson 150 mm @ 30°
+HullRearLower_150mm_30deg,Hull armour,Lower rear plate 150 mm @ 30°
+HullRearUpper_150mm_36deg,Hull armour,Upper rear plate 150 mm @ 36°
+HullRoofFront_100mm,Hull armour,Hull roof front 100 mm
+HullRoof_50mm,Hull armour,Hull roof 50 mm (engine deck and turret ring)
+LFP_200mm_35deg,Hull armour,Lower front plate 200 mm @ 35°
+UFP_200mm_55deg,Hull armour,Upper front plate 200 mm @ 55°
+TurretFloor_93mm,Turret armour,Turret floor 93 mm
+TurretBasket_55mm,Turret armour,Turret basket wall 55 mm
+TurretFront_220mm,Turret armour,Turret front 220 mm (rounded)
+TurretSide_R_200mm_30deg,Turret armour,Turret side right 200 mm @ 30°
+TurretRear_200mm_15deg,Turret armour,Turret rear 200 mm @ 15°
+TurretSide_L_200mm_30deg,Turret armour,Turret side left 200 mm @ 30°
+TurretRoof_60mm,Turret armour,Turret roof 60 mm
+Mantlet_250mm_300max,Turret armour,Gun mantlet 250 mm (300 mm around the guns)
+Gun_Barrel_128mm_KwK44,Gun,12.8 cm KwK 44 L/55 barrel
+Gun_Breech_128mm,Gun,12.8 cm breech block
+Gun_RecoilCylinder_L,Gun,12.8 cm recoil cylinder left
+Gun_RecoilCylinder_R,Gun,12.8 cm recoil cylinder right
+Gun_Barrel_75mm_KwK44,Gun,7.5 cm KwK 44 L/36.5 coaxial barrel
+Gun_Breech_75mm,Gun,7.5 cm breech block

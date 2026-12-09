@@ -1,0 +1,6 @@
+# CMake / MSVC build output
+build/
+build-*/
+out/
+.vs/
+*.user

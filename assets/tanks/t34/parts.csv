@@ -1,0 +1,88 @@
+object,category,label
+Engine_Crankcase_AV1790,Internals,AV-1790 engine crankcase
+Engine_CylBank_L,Internals,AV-1790 cylinder bank left
+Engine_CylBank_R,Internals,AV-1790 cylinder bank right
+Transmission_CD850,Internals,CD-850 cross-drive transmission
+FuelTank_L_Gasoline,Internals,Fuel left (gasoline 672 l)
+FuelTank_R_Gasoline,Internals,Fuel right (gasoline 672 l)
+Firewall_13mm,Internals,Engine firewall 13 mm
+Track_L,Running gear,Track left (711 mm wide)
+RoadWheel_L1,Running gear,Road wheel left 1 (dual)
+RoadWheel_L2,Running gear,Road wheel left 2 (dual)
+RoadWheel_L3,Running gear,Road wheel left 3 (dual)
+RoadWheel_L4,Running gear,Road wheel left 4 (dual)
+RoadWheel_L5,Running gear,Road wheel left 5 (dual)
+RoadWheel_L6,Running gear,Road wheel left 6 (dual)
+RoadWheel_L7,Running gear,Road wheel left 7 (dual)
+RoadWheel_L8,Running gear,Road wheel left 8 (dual)
+ReturnRoller_L1,Running gear,Return roller left 1
+ReturnRoller_L2,Running gear,Return roller left 2
+ReturnRoller_L3,Running gear,Return roller left 3
+ReturnRoller_L4,Running gear,Return roller left 4
+ReturnRoller_L5,Running gear,Return roller left 5
+ReturnRoller_L6,Running gear,Return roller left 6
+ReturnRoller_L7,Running gear,Return roller left 7
+Idler_L,Running gear,Idler left (front)
+Sprocket_L,Running gear,Drive sprocket left (rear)
+FinalDrive_L,Running gear,Final drive housing left
+Fender_SandShield_L_6mm,Running gear,Fender and sand shield left 6 mm
+Track_R,Running gear,Track right (711 mm wide)
+RoadWheel_R1,Running gear,Road wheel right 1 (dual)
+RoadWheel_R2,Running gear,Road wheel right 2 (dual)
+RoadWheel_R3,Running gear,Road wheel right 3 (dual)
+RoadWheel_R4,Running gear,Road wheel right 4 (dual)
+RoadWheel_R5,Running gear,Road wheel right 5 (dual)
+RoadWheel_R6,Running gear,Road wheel right 6 (dual)
+RoadWheel_R7,Running gear,Road wheel right 7 (dual)
+RoadWheel_R8,Running gear,Road wheel right 8 (dual)
+ReturnRoller_R1,Running gear,Return roller right 1
+ReturnRoller_R2,Running gear,Return roller right 2
+ReturnRoller_R3,Running gear,Return roller right 3
+ReturnRoller_R4,Running gear,Return roller right 4
+ReturnRoller_R5,Running gear,Return roller right 5
+ReturnRoller_R6,Running gear,Return roller right 6
+ReturnRoller_R7,Running gear,Return roller right 7
+Idler_R,Running gear,Idler right (front)
+Sprocket_R,Running gear,Drive sprocket right (rear)
+FinalDrive_R,Running gear,Final drive housing right
+Fender_SandShield_R_6mm,Running gear,Fender and sand shield right 6 mm
+FloorFront_25mm,Hull armour,Floor front 25 mm
+FloorRear_13mm,Hull armour,Floor rear 13 mm
+SponsonFloorFront_L_25mm,Hull armour,Sponson floor front left 25 mm
+SponsonFloorRear_L_25mm,Hull armour,Sponson floor rear left 25 mm
+HullSideLowerFront_L_76mm,Hull armour,Lower hull side front left 76 mm
+HullSideLowerRear_L_51mm,Hull armour,Lower hull side rear left 51 mm
+HullSideUpperFront_L_76mm,Hull armour,Upper hull side front left 76 mm
+HullSideUpperRear_L_51mm,Hull armour,Upper hull side rear left 51 mm
+SponsonFloorFront_R_25mm,Hull armour,Sponson floor front right 25 mm
+SponsonFloorRear_R_25mm,Hull armour,Sponson floor rear right 25 mm
+HullSideLowerFront_R_76mm,Hull armour,Lower hull side front right 76 mm
+HullSideLowerRear_R_51mm,Hull armour,Lower hull side rear right 51 mm
+HullSideUpperFront_R_76mm,Hull armour,Upper hull side front right 76 mm
+HullSideUpperRear_R_51mm,Hull armour,Upper hull side rear right 51 mm
+HullRearLower_19mm_62deg,Hull armour,Lower rear plate 19 mm @ 62°
+HullRearCenter_51mm_9deg,Hull armour,Rear plate centre 51 mm @ 9°
+HullRearUpper_51mm_9deg,Hull armour,Upper rear plate 51 mm @ 9°
+EngineDeck_25mm,Hull armour,Engine deck 25 mm
+HullRoofFront_38mm,Hull armour,Hull roof front 38 mm (turret ring)
+LFP_70mm_58deg,Hull armour,Lower front plate 70 mm @ 58° (cast)
+UFP_102mm_54deg,Hull armour,Upper front plate 102 mm @ 54°
+TurretFloor_25mm,Turret armour,Turret floor 25 mm
+TurretFront_178mm,Turret armour,Turret front 178 mm (cast)
+TurretCheek_R_158mm,Turret armour,Turret cheek right 158 mm (cast)
+TurretSide_R_127mm,Turret armour,Turret side right 127 mm (cast)
+TurretBustleSide_R_102mm,Turret armour,Turret bustle side right 102 mm (cast)
+TurretRear_102mm,Turret armour,Turret rear 102 mm (cast)
+TurretBustleSide_L_102mm,Turret armour,Turret bustle side left 102 mm (cast)
+TurretSide_L_127mm,Turret armour,Turret side left 127 mm (cast)
+TurretCheek_L_158mm,Turret armour,Turret cheek left 158 mm (cast)
+TurretRoofFront_38mm,Turret armour,Turret roof front 38 mm
+TurretRoofRear_25mm,Turret armour,Turret roof rear 25 mm
+Cupola_51mm,Turret armour,Commander's cupola 51 mm (cast)
+CupolaHatch_25mm,Turret armour,Cupola hatch 25 mm
+TurretCounterweight_102mm,Turret armour,Turret rear counterweight plate 102 mm
+Mantlet_203mm_279max,Turret armour,Gun shield 203 mm (279 mm at the gun collar)
+Gun_Barrel_120mm_T53,Gun,120 mm T53 gun barrel
+Gun_Breech,Gun,120 mm breech block
+Gun_RecoilCylinder_L,Gun,Recoil cylinder left
+Gun_RecoilCylinder_R,Gun,Recoil cylinder right

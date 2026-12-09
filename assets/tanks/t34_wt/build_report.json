@@ -1,0 +1,1716 @@
+{
+ "objects": [
+  {
+   "object": "Engine_Crankcase_AV1790",
+   "category": "Internals",
+   "label": "Engine Crankcase AV1790",
+   "material": "Aluminium 6061-T6",
+   "triangles": 12,
+   "volume_m3": 0.2695,
+   "mass_kg": 727.6,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.275,
+    0.8394,
+    0.8013
+   ],
+   "bbox_max": [
+    0.275,
+    1.1894,
+    2.2013
+   ]
+  },
+  {
+   "object": "Engine_CylBank_L",
+   "category": "Internals",
+   "label": "Engine Cyl Bank (left)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 12,
+   "volume_m3": 0.1456,
+   "mass_kg": 393.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.32,
+    1.1894,
+    0.8513
+   ],
+   "bbox_max": [
+    -0.04,
+    1.5894,
+    2.1513
+   ]
+  },
+  {
+   "object": "Engine_CylBank_R",
+   "category": "Internals",
+   "label": "Engine Cyl Bank (right)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 12,
+   "volume_m3": 0.1456,
+   "mass_kg": 393.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.04,
+    1.1894,
+    0.8513
+   ],
+   "bbox_max": [
+    0.32,
+    1.5894,
+    2.1513
+   ]
+  },
+  {
+   "object": "Firewall_13mm",
+   "category": "Internals",
+   "label": "Firewall 13 mm",
+   "material": "Mild Steel",
+   "triangles": 12,
+   "volume_m3": 0.02964,
+   "mass_kg": 232.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0,
+    0.4894,
+    0.3343
+   ],
+   "bbox_max": [
+    1.0,
+    1.6294,
+    0.3473
+   ]
+  },
+  {
+   "object": "FuelTank_L_Gasoline",
+   "category": "Internals",
+   "label": "Fuel Tank (left) Gasoline",
+   "material": "Gasoline",
+   "triangles": 12,
+   "volume_m3": 0.30912,
+   "mass_kg": 228.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.01,
+    0.8294,
+    0.9813
+   ],
+   "bbox_max": [
+    -0.55,
+    1.4694,
+    2.0313
+   ]
+  },
+  {
+   "object": "FuelTank_R_Gasoline",
+   "category": "Internals",
+   "label": "Fuel Tank (right) Gasoline",
+   "material": "Gasoline",
+   "triangles": 12,
+   "volume_m3": 0.30912,
+   "mass_kg": 228.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.55,
+    0.8294,
+    0.9813
+   ],
+   "bbox_max": [
+    1.01,
+    1.4694,
+    2.0313
+   ]
+  },
+  {
+   "object": "Transmission_CD850",
+   "category": "Internals",
+   "label": "Transmission CD850",
+   "material": "Aluminium 6061-T6",
+   "triangles": 12,
+   "volume_m3": 0.3192,
+   "mass_kg": 861.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.57,
+    0.8294,
+    2.3313
+   ],
+   "bbox_max": [
+    0.57,
+    1.3294,
+    2.8913
+   ]
+  },
+  {
+   "object": "Fender_SandShield_L",
+   "category": "Running gear",
+   "label": "Fender Sand Shield (left)",
+   "material": "Mild Steel",
+   "triangles": 710,
+   "volume_m3": 0.02646,
+   "mass_kg": 207.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.9094,
+    1.1392,
+    -3.8738
+   ],
+   "bbox_max": [
+    -1.0833,
+    1.6103,
+    2.9594
+   ]
+  },
+  {
+   "object": "Fender_SandShield_R",
+   "category": "Running gear",
+   "label": "Fender Sand Shield (right)",
+   "material": "Mild Steel",
+   "triangles": 544,
+   "volume_m3": 0.02211,
+   "mass_kg": 173.6,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.0835,
+    1.1396,
+    -3.8807
+   ],
+   "bbox_max": [
+    1.9177,
+    1.4715,
+    2.9594
+   ]
+  },
+  {
+   "object": "Idler_L",
+   "category": "Running gear",
+   "label": "Idler (left)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 718,
+   "volume_m3": 0.0927,
+   "mass_kg": 250.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.5306,
+    -3.8532
+   ],
+   "bbox_max": [
+    -1.2641,
+    1.1959,
+    -3.1869
+   ]
+  },
+  {
+   "object": "Idler_R",
+   "category": "Running gear",
+   "label": "Idler (right)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 718,
+   "volume_m3": 0.09271,
+   "mass_kg": 250.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.264,
+    0.5306,
+    -3.8532
+   ],
+   "bbox_max": [
+    1.6611,
+    1.196,
+    -3.188
+   ]
+  },
+  {
+   "object": "ReturnRoller_L1",
+   "category": "Running gear",
+   "label": "Return roller left 1",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01691,
+   "mass_kg": 45.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    -2.6498
+   ],
+   "bbox_max": [
+    -1.3078,
+    1.2529,
+    -2.2862
+   ]
+  },
+  {
+   "object": "ReturnRoller_L2",
+   "category": "Running gear",
+   "label": "Return roller left 2",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01774,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    -1.9429
+   ],
+   "bbox_max": [
+    -1.2836,
+    1.2528,
+    -1.5792
+   ]
+  },
+  {
+   "object": "ReturnRoller_L3",
+   "category": "Running gear",
+   "label": "Return roller left 3",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01774,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    -1.218
+   ],
+   "bbox_max": [
+    -1.2836,
+    1.2528,
+    -0.8543
+   ]
+  },
+  {
+   "object": "ReturnRoller_L4",
+   "category": "Running gear",
+   "label": "Return roller left 4",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01774,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    -0.4899
+   ],
+   "bbox_max": [
+    -1.2836,
+    1.2528,
+    -0.1262
+   ]
+  },
+  {
+   "object": "ReturnRoller_L5",
+   "category": "Running gear",
+   "label": "Return roller left 5",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01774,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    0.2399
+   ],
+   "bbox_max": [
+    -1.2836,
+    1.2528,
+    0.6036
+   ]
+  },
+  {
+   "object": "ReturnRoller_L6",
+   "category": "Running gear",
+   "label": "Return roller left 6",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01774,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    0.9834
+   ],
+   "bbox_max": [
+    -1.2836,
+    1.2528,
+    1.3469
+   ]
+  },
+  {
+   "object": "ReturnRoller_L7",
+   "category": "Running gear",
+   "label": "Return roller left 7",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5767,
+    0.8892,
+    1.7253
+   ],
+   "bbox_max": [
+    -1.2838,
+    1.2528,
+    2.0888
+   ]
+  },
+  {
+   "object": "ReturnRoller_R1",
+   "category": "Running gear",
+   "label": "Return roller right 1",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01691,
+   "mass_kg": 45.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.308,
+    0.8892,
+    -2.6066
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    -2.2429
+   ]
+  },
+  {
+   "object": "ReturnRoller_R2",
+   "category": "Running gear",
+   "label": "Return roller right 2",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8892,
+    -1.8996
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    -1.5359
+   ]
+  },
+  {
+   "object": "ReturnRoller_R3",
+   "category": "Running gear",
+   "label": "Return roller right 3",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8892,
+    -1.1749
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    -0.8112
+   ]
+  },
+  {
+   "object": "ReturnRoller_R4",
+   "category": "Running gear",
+   "label": "Return roller right 4",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8892,
+    -0.4466
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    -0.0831
+   ]
+  },
+  {
+   "object": "ReturnRoller_R5",
+   "category": "Running gear",
+   "label": "Return roller right 5",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8891,
+    0.2833
+   ],
+   "bbox_max": [
+    1.577,
+    1.2528,
+    0.647
+   ]
+  },
+  {
+   "object": "ReturnRoller_R6",
+   "category": "Running gear",
+   "label": "Return roller right 6",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01773,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8892,
+    1.0266
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    1.3903
+   ]
+  },
+  {
+   "object": "ReturnRoller_R7",
+   "category": "Running gear",
+   "label": "Return roller right 7",
+   "material": "Aluminium 6061-T6",
+   "triangles": 238,
+   "volume_m3": 0.01772,
+   "mass_kg": 47.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.284,
+    0.8892,
+    1.7685
+   ],
+   "bbox_max": [
+    1.577,
+    1.2529,
+    2.132
+   ]
+  },
+  {
+   "object": "RoadWheel_L1",
+   "category": "Running gear",
+   "label": "Road wheel left 1",
+   "material": "Aluminium 6061-T6",
+   "triangles": 746,
+   "volume_m3": 0.09367,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.0859,
+    -3.3001
+   ],
+   "bbox_max": [
+    -1.264,
+    0.7507,
+    -2.6359
+   ]
+  },
+  {
+   "object": "RoadWheel_L2",
+   "category": "Running gear",
+   "label": "Road wheel left 2",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09367,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.087,
+    -2.4766
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.7497,
+    -1.8138
+   ]
+  },
+  {
+   "object": "RoadWheel_L3",
+   "category": "Running gear",
+   "label": "Road wheel left 3",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09364,
+   "mass_kg": 252.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.0857,
+    -1.7554
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.751,
+    -1.09
+   ]
+  },
+  {
+   "object": "RoadWheel_L4",
+   "category": "Running gear",
+   "label": "Road wheel left 4",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09366,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.086,
+    -1.0321
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.7507,
+    -0.3673
+   ]
+  },
+  {
+   "object": "RoadWheel_L5",
+   "category": "Running gear",
+   "label": "Road wheel left 5",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09366,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.0864,
+    -0.3085
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.7503,
+    0.3554
+   ]
+  },
+  {
+   "object": "RoadWheel_L6",
+   "category": "Running gear",
+   "label": "Road wheel left 6",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09366,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.087,
+    0.415
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.7497,
+    1.078
+   ]
+  },
+  {
+   "object": "RoadWheel_L7",
+   "category": "Running gear",
+   "label": "Road wheel left 7",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09365,
+   "mass_kg": 252.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.0857,
+    1.1373
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.751,
+    1.8027
+   ]
+  },
+  {
+   "object": "RoadWheel_L8",
+   "category": "Running gear",
+   "label": "Road wheel left 8",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09367,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.6609,
+    0.0857,
+    1.8597
+   ],
+   "bbox_max": [
+    -1.2638,
+    0.751,
+    2.5249
+   ]
+  },
+  {
+   "object": "RoadWheel_R1",
+   "category": "Running gear",
+   "label": "Road wheel right 1",
+   "material": "Aluminium 6061-T6",
+   "triangles": 748,
+   "volume_m3": 0.09369,
+   "mass_kg": 253.0,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.086,
+    -3.3009
+   ],
+   "bbox_max": [
+    1.6611,
+    0.7507,
+    -2.6362
+   ]
+  },
+  {
+   "object": "RoadWheel_R2",
+   "category": "Running gear",
+   "label": "Road wheel right 2",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09369,
+   "mass_kg": 253.0,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.086,
+    -2.4343
+   ],
+   "bbox_max": [
+    1.6611,
+    0.7507,
+    -1.7696
+   ]
+  },
+  {
+   "object": "RoadWheel_R3",
+   "category": "Running gear",
+   "label": "Road wheel right 3",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09367,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.0857,
+    -1.7121
+   ],
+   "bbox_max": [
+    1.6611,
+    0.751,
+    -1.0467
+   ]
+  },
+  {
+   "object": "RoadWheel_R4",
+   "category": "Running gear",
+   "label": "Road wheel right 4",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09368,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.0864,
+    -0.9885
+   ],
+   "bbox_max": [
+    1.6611,
+    0.7503,
+    -0.3245
+   ]
+  },
+  {
+   "object": "RoadWheel_R5",
+   "category": "Running gear",
+   "label": "Road wheel right 5",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09369,
+   "mass_kg": 253.0,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.0857,
+    -0.2659
+   ],
+   "bbox_max": [
+    1.6611,
+    0.7509,
+    0.3993
+   ]
+  },
+  {
+   "object": "RoadWheel_R6",
+   "category": "Running gear",
+   "label": "Road wheel right 6",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09368,
+   "mass_kg": 252.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.0857,
+    0.4572
+   ],
+   "bbox_max": [
+    1.6611,
+    0.751,
+    1.1225
+   ]
+  },
+  {
+   "object": "RoadWheel_R7",
+   "category": "Running gear",
+   "label": "Road wheel right 7",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09364,
+   "mass_kg": 252.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2645,
+    0.0857,
+    1.1806
+   ],
+   "bbox_max": [
+    1.6616,
+    0.751,
+    1.8459
+   ]
+  },
+  {
+   "object": "RoadWheel_R8",
+   "category": "Running gear",
+   "label": "Road wheel right 8",
+   "material": "Aluminium 6061-T6",
+   "triangles": 716,
+   "volume_m3": 0.09369,
+   "mass_kg": 253.0,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.2641,
+    0.0857,
+    1.9028
+   ],
+   "bbox_max": [
+    1.6611,
+    0.751,
+    2.5684
+   ]
+  },
+  {
+   "object": "Sprocket_L",
+   "category": "Running gear",
+   "label": "Sprocket (left)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 2012,
+   "volume_m3": 0.0947,
+   "mass_kg": 255.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.7265,
+    0.5016,
+    2.5392
+   ],
+   "bbox_max": [
+    -1.1598,
+    1.3198,
+    3.3619
+   ]
+  },
+  {
+   "object": "Sprocket_R",
+   "category": "Running gear",
+   "label": "Sprocket (right)",
+   "material": "Aluminium 6061-T6",
+   "triangles": 2012,
+   "volume_m3": 0.09469,
+   "mass_kg": 255.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.1588,
+    0.5016,
+    2.5384
+   ],
+   "bbox_max": [
+    1.7254,
+    1.3198,
+    3.361
+   ]
+  },
+  {
+   "object": "Suspension_L",
+   "category": "Running gear",
+   "label": "Suspension (left)",
+   "material": "Mild Steel",
+   "triangles": 1338,
+   "volume_m3": 0.05701,
+   "mass_kg": 447.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.3054,
+    0.3299,
+    -3.5514
+   ],
+   "bbox_max": [
+    -1.0631,
+    0.9553,
+    2.2778
+   ]
+  },
+  {
+   "object": "Suspension_R",
+   "category": "Running gear",
+   "label": "Suspension (right)",
+   "material": "Mild Steel",
+   "triangles": 1338,
+   "volume_m3": 0.057,
+   "mass_kg": 447.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.0633,
+    0.3299,
+    -3.5525
+   ],
+   "bbox_max": [
+    1.3056,
+    0.9553,
+    2.3211
+   ]
+  },
+  {
+   "object": "Track_L",
+   "category": "Running gear",
+   "label": "Track (left)",
+   "material": "Mild Steel",
+   "triangles": 4368,
+   "volume_m3": 0.44749,
+   "mass_kg": 3512.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.8551,
+    0.0,
+    -3.9591
+   ],
+   "bbox_max": [
+    -1.1491,
+    1.3481,
+    3.3905
+   ]
+  },
+  {
+   "object": "Track_R",
+   "category": "Running gear",
+   "label": "Track (right)",
+   "material": "Mild Steel",
+   "triangles": 4360,
+   "volume_m3": 0.44749,
+   "mass_kg": 3512.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    1.1491,
+    0.0,
+    -3.9591
+   ],
+   "bbox_max": [
+    1.8551,
+    1.3481,
+    3.3905
+   ]
+  },
+  {
+   "object": "EngineDeck_25mm",
+   "category": "Hull armour",
+   "label": "Engine deck 25 mm",
+   "material": "RHA Steel",
+   "triangles": 11082,
+   "volume_m3": 0.21314,
+   "mass_kg": 1673.2,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5436,
+    1.4688,
+    0.33
+   ],
+   "bbox_max": [
+    1.5435,
+    1.8255,
+    3.6723
+   ]
+  },
+  {
+   "object": "FloorFront_25mm",
+   "category": "Hull armour",
+   "label": "Floor, fighting compartment 25 mm",
+   "material": "RHA Steel",
+   "triangles": 6446,
+   "volume_m3": 0.17423,
+   "mass_kg": 1367.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0495,
+    0.4534,
+    -3.4597
+   ],
+   "bbox_max": [
+    1.053,
+    0.6608,
+    0.3325
+   ]
+  },
+  {
+   "object": "FloorRear_13mm",
+   "category": "Hull armour",
+   "label": "Floor, engine bay 13 mm",
+   "material": "RHA Steel",
+   "triangles": 5314,
+   "volume_m3": 0.05805,
+   "mass_kg": 455.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0951,
+    0.4576,
+    0.33
+   ],
+   "bbox_max": [
+    1.0458,
+    0.6529,
+    3.2997
+   ]
+  },
+  {
+   "object": "HullRearLower_19mm_59deg",
+   "category": "Hull armour",
+   "label": "Rear plate lower 19 mm @ 59 deg",
+   "material": "RHA Steel",
+   "triangles": 14428,
+   "volume_m3": 0.04924,
+   "mass_kg": 386.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0951,
+    0.4617,
+    2.3481
+   ],
+   "bbox_max": [
+    1.0828,
+    1.5084,
+    3.6509
+   ]
+  },
+  {
+   "object": "HullRearUpper_51mm",
+   "category": "Hull armour",
+   "label": "Rear plate upper 51 mm",
+   "material": "RHA Steel",
+   "triangles": 19962,
+   "volume_m3": 0.05252,
+   "mass_kg": 412.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0808,
+    1.1178,
+    2.4123
+   ],
+   "bbox_max": [
+    1.0828,
+    1.6372,
+    3.7114
+   ]
+  },
+  {
+   "object": "HullRoof_38mm",
+   "category": "Hull armour",
+   "label": "Hull roof 38 mm (turret ring open)",
+   "material": "RHA Steel",
+   "triangles": 71388,
+   "volume_m3": 0.18251,
+   "mass_kg": 1432.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5436,
+    1.4361,
+    -2.9795
+   ],
+   "bbox_max": [
+    1.5435,
+    1.7327,
+    0.3687
+   ]
+  },
+  {
+   "object": "HullSideFront_L_76mm",
+   "category": "Hull armour",
+   "label": "Hull Side Front (left) 76 mm",
+   "material": "RHA Steel",
+   "triangles": 55478,
+   "volume_m3": 0.23964,
+   "mass_kg": 1881.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5461,
+    0.4607,
+    -3.5439
+   ],
+   "bbox_max": [
+    -0.1555,
+    1.7023,
+    0.3403
+   ]
+  },
+  {
+   "object": "HullSideFront_R_76mm",
+   "category": "Hull armour",
+   "label": "Hull Side Front (right) 76 mm",
+   "material": "RHA Steel",
+   "triangles": 52898,
+   "volume_m3": 0.24379,
+   "mass_kg": 1913.7,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.1581,
+    0.4607,
+    -3.5439
+   ],
+   "bbox_max": [
+    1.5501,
+    1.7014,
+    0.3332
+   ]
+  },
+  {
+   "object": "HullSideRear_L_51mm",
+   "category": "Hull armour",
+   "label": "Hull Side Rear (left) 51 mm",
+   "material": "RHA Steel",
+   "triangles": 43422,
+   "volume_m3": 0.22188,
+   "mass_kg": 1741.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.546,
+    0.5028,
+    0.3299
+   ],
+   "bbox_max": [
+    -0.2254,
+    1.8215,
+    3.707
+   ]
+  },
+  {
+   "object": "HullSideRear_R_51mm",
+   "category": "Hull armour",
+   "label": "Hull Side Rear (right) 51 mm",
+   "material": "RHA Steel",
+   "triangles": 38836,
+   "volume_m3": 0.16725,
+   "mass_kg": 1312.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.2294,
+    0.5032,
+    0.3299
+   ],
+   "bbox_max": [
+    1.5501,
+    1.8222,
+    3.7071
+   ]
+  },
+  {
+   "object": "LFP_70mm_cast",
+   "category": "Hull armour",
+   "label": "Lower front (cast nose) 70 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 26634,
+   "volume_m3": 0.16268,
+   "mass_kg": 1277.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0835,
+    0.4594,
+    -3.7116
+   ],
+   "bbox_max": [
+    1.0834,
+    0.9884,
+    -2.7857
+   ]
+  },
+  {
+   "object": "SponsonFloor_L_25mm",
+   "category": "Hull armour",
+   "label": "Sponson Floor (left) 25 mm",
+   "material": "RHA Steel",
+   "triangles": 3690,
+   "volume_m3": 0.04858,
+   "mass_kg": 381.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.5428,
+    1.3095,
+    -2.9078
+   ],
+   "bbox_max": [
+    -0.8427,
+    1.5157,
+    3.6597
+   ]
+  },
+  {
+   "object": "SponsonFloor_R_25mm",
+   "category": "Hull armour",
+   "label": "Sponson Floor (right) 25 mm",
+   "material": "RHA Steel",
+   "triangles": 3392,
+   "volume_m3": 0.0496,
+   "mass_kg": 389.4,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.8409,
+    1.3095,
+    -2.8992
+   ],
+   "bbox_max": [
+    1.5435,
+    1.516,
+    3.6612
+   ]
+  },
+  {
+   "object": "UFP_102mm_54deg",
+   "category": "Hull armour",
+   "label": "Upper front plate 102 mm @ 54 deg",
+   "material": "RHA Steel",
+   "triangles": 69912,
+   "volume_m3": 0.26876,
+   "mass_kg": 2109.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.1374,
+    0.8616,
+    -3.7007
+   ],
+   "bbox_max": [
+    1.1342,
+    1.7011,
+    -2.5158
+   ]
+  },
+  {
+   "object": "CupolaHatch_25mm",
+   "category": "Turret armour",
+   "label": "Cupola hatch",
+   "material": "Cast Armour Steel",
+   "triangles": 1032,
+   "volume_m3": 0.02178,
+   "mass_kg": 170.9,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.4538,
+    2.9122,
+    0.1221
+   ],
+   "bbox_max": [
+    0.4604,
+    2.9526,
+    1.0768
+   ]
+  },
+  {
+   "object": "Cupola_51mm",
+   "category": "Turret armour",
+   "label": "Commander's cupola 51 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 5924,
+   "volume_m3": 0.02061,
+   "mass_kg": 161.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.5842,
+    2.7878,
+    0.0526
+   ],
+   "bbox_max": [
+    0.5884,
+    2.9767,
+    1.1456
+   ]
+  },
+  {
+   "object": "Mantlet_203mm",
+   "category": "Turret armour",
+   "label": "Gun shield (mantlet) 203-279 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 1750,
+   "volume_m3": 0.28361,
+   "mass_kg": 2226.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.7179,
+    1.7828,
+    -2.7008
+   ],
+   "bbox_max": [
+    0.791,
+    2.7603,
+    -2.0299
+   ]
+  },
+  {
+   "object": "TurretBustleSide_L_102mm",
+   "category": "Turret armour",
+   "label": "Turret Bustle Side (left) 102 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 11830,
+   "volume_m3": 0.11365,
+   "mass_kg": 892.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.2114,
+    1.6455,
+    -0.6395
+   ],
+   "bbox_max": [
+    -0.2172,
+    2.9044,
+    1.5308
+   ]
+  },
+  {
+   "object": "TurretBustleSide_R_102mm",
+   "category": "Turret armour",
+   "label": "Turret Bustle Side (right) 102 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 14206,
+   "volume_m3": 0.10148,
+   "mass_kg": 796.6,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.2195,
+    1.6457,
+    -0.6397
+   ],
+   "bbox_max": [
+    1.2252,
+    2.9103,
+    1.5383
+   ]
+  },
+  {
+   "object": "TurretCheek_L_158mm",
+   "category": "Turret armour",
+   "label": "Turret Cheek (left) 158 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 8724,
+   "volume_m3": 0.09068,
+   "mass_kg": 711.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.1373,
+    1.6455,
+    -2.0805
+   ],
+   "bbox_max": [
+    -0.4666,
+    2.6466,
+    -1.3544
+   ]
+  },
+  {
+   "object": "TurretCheek_R_158mm",
+   "category": "Turret armour",
+   "label": "Turret Cheek (right) 158 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 24326,
+   "volume_m3": 0.09051,
+   "mass_kg": 710.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.2423,
+    1.6456,
+    -2.2523
+   ],
+   "bbox_max": [
+    1.1395,
+    2.8293,
+    -1.1968
+   ]
+  },
+  {
+   "object": "TurretCounterweight_102mm",
+   "category": "Turret armour",
+   "label": "Turret rear counterweight 102 mm (RHA)",
+   "material": "RHA Steel",
+   "triangles": 34510,
+   "volume_m3": 0.14616,
+   "mass_kg": 1147.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.9082,
+    1.6461,
+    -0.1611
+   ],
+   "bbox_max": [
+    0.9022,
+    2.9099,
+    1.7844
+   ]
+  },
+  {
+   "object": "TurretFloor_25mm",
+   "category": "Turret armour",
+   "label": "Turret floor 25 mm",
+   "material": "RHA Steel",
+   "triangles": 4874,
+   "volume_m3": 0.0979,
+   "mass_kg": 768.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.1088,
+    1.347,
+    -1.9935
+   ],
+   "bbox_max": [
+    1.1015,
+    1.3812,
+    0.2167
+   ]
+  },
+  {
+   "object": "TurretFront_178mm",
+   "category": "Turret armour",
+   "label": "Turret front 178 mm (cast)",
+   "material": "Cast Armour Steel",
+   "triangles": 11254,
+   "volume_m3": 0.11589,
+   "mass_kg": 909.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.5736,
+    1.6459,
+    -2.2752
+   ],
+   "bbox_max": [
+    0.6403,
+    2.7551,
+    -1.8176
+   ]
+  },
+  {
+   "object": "TurretHatches_25mm",
+   "category": "Turret armour",
+   "label": "Loader / gunner hatch covers",
+   "material": "RHA Steel",
+   "triangles": 264,
+   "volume_m3": 0.01051,
+   "mass_kg": 82.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.8131,
+    2.7832,
+    -0.558
+   ],
+   "bbox_max": [
+    0.8131,
+    2.9146,
+    0.0322
+   ]
+  },
+  {
+   "object": "TurretRear_102mm",
+   "category": "Turret armour",
+   "label": "Turret rear wall 102 mm (cast)",
+   "material": "Cast Armour Steel",
+   "triangles": 65084,
+   "volume_m3": 0.09581,
+   "mass_kg": 752.1,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.8261,
+    1.7398,
+    0.104
+   ],
+   "bbox_max": [
+    0.821,
+    2.8197,
+    1.6837
+   ]
+  },
+  {
+   "object": "TurretRing_51mm",
+   "category": "Turret armour",
+   "label": "Turret ring skirt 51 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 24226,
+   "volume_m3": 0.13007,
+   "mass_kg": 1021.0,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.0999,
+    1.3483,
+    -1.9847
+   ],
+   "bbox_max": [
+    1.0928,
+    1.6918,
+    0.2079
+   ]
+  },
+  {
+   "object": "TurretRoofFront_38mm",
+   "category": "Turret armour",
+   "label": "Turret roof front 38 mm",
+   "material": "RHA Steel",
+   "triangles": 4216,
+   "volume_m3": 0.09573,
+   "mass_kg": 751.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.1753,
+    2.5021,
+    -2.238
+   ],
+   "bbox_max": [
+    1.1778,
+    2.9371,
+    -0.7483
+   ]
+  },
+  {
+   "object": "TurretRoofRear_25mm",
+   "category": "Turret armour",
+   "label": "Turret roof rear 25 mm",
+   "material": "RHA Steel",
+   "triangles": 10674,
+   "volume_m3": 0.12083,
+   "mass_kg": 948.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.1751,
+    2.5216,
+    -0.8942
+   ],
+   "bbox_max": [
+    1.2135,
+    2.9422,
+    1.7537
+   ]
+  },
+  {
+   "object": "TurretSide_L_127mm",
+   "category": "Turret armour",
+   "label": "Turret Side (left) 127 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 8412,
+   "volume_m3": 0.1278,
+   "mass_kg": 1003.2,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.277,
+    1.6458,
+    -1.5766
+   ],
+   "bbox_max": [
+    -0.9346,
+    2.6881,
+    -0.2843
+   ]
+  },
+  {
+   "object": "TurretSide_R_127mm",
+   "category": "Turret armour",
+   "label": "Turret Side (right) 127 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 11048,
+   "volume_m3": 0.15633,
+   "mass_kg": 1227.2,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.9397,
+    1.6457,
+    -1.5781
+   ],
+   "bbox_max": [
+    1.2778,
+    2.6873,
+    0.1011
+   ]
+  },
+  {
+   "object": "TurretUnderside_51mm",
+   "category": "Turret armour",
+   "label": "Turret overhang underside 51 mm",
+   "material": "Cast Armour Steel",
+   "triangles": 41502,
+   "volume_m3": 0.25404,
+   "mass_kg": 1994.2,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -1.2197,
+    1.6174,
+    -2.2716
+   ],
+   "bbox_max": [
+    1.2573,
+    2.8928,
+    1.7679
+   ]
+  },
+  {
+   "object": "Gun_Barrel_120mm_T53",
+   "category": "Gun",
+   "label": "120 mm T53 barrel (bore 120 mm)",
+   "material": "RHA Steel",
+   "triangles": 576,
+   "volume_m3": 0.36376,
+   "mass_kg": 2855.5,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.1764,
+    2.011,
+    -7.2315
+   ],
+   "bbox_max": [
+    0.1764,
+    2.3638,
+    -0.7565
+   ]
+  },
+  {
+   "object": "Gun_Breech",
+   "category": "Gun",
+   "label": "Breech",
+   "material": "RHA Steel",
+   "triangles": 460,
+   "volume_m3": 0.11303,
+   "mass_kg": 887.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.2994,
+    1.8766,
+    -1.4487
+   ],
+   "bbox_max": [
+    0.2994,
+    2.581,
+    -0.3144
+   ]
+  },
+  {
+   "object": "Gun_Muzzle",
+   "category": "Gun",
+   "label": "Muzzle",
+   "material": "RHA Steel",
+   "triangles": 812,
+   "volume_m3": 0.01258,
+   "mass_kg": 98.8,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.1959,
+    2.0346,
+    -7.6989
+   ],
+   "bbox_max": [
+    0.1959,
+    2.3398,
+    -7.2592
+   ]
+  },
+  {
+   "object": "Gun_RecoilCylinders",
+   "category": "Gun",
+   "label": "Recoil cylinders",
+   "material": "RHA Steel",
+   "triangles": 414,
+   "volume_m3": 0.04742,
+   "mass_kg": 372.3,
+   "open_half_edges": 0,
+   "bbox_min": [
+    -0.2421,
+    2.3396,
+    -1.6646
+   ],
+   "bbox_max": [
+    0.2419,
+    2.5469,
+    -0.7839
+   ]
+  },
+  {
+   "object": "MG_M1919_Bow",
+   "category": "Gun",
+   "label": ".30 cal M1919A4 (bow)",
+   "material": "Mild Steel",
+   "triangles": 1986,
+   "volume_m3": 0.00326,
+   "mass_kg": 25.6,
+   "open_half_edges": 0,
+   "bbox_min": [
+    0.6816,
+    1.0932,
+    -3.7689
+   ],
+   "bbox_max": [
+    0.7753,
+    1.2845,
+    -2.7429
+   ]
+  }
+ ],
+ "mass_by_category": {
+  "Hull armour": 16735.2,
+  "Turret armour": 16275.8,
+  "Running gear": 14026.6,
+  "Gun": 4239.5,
+  "Internals": 3065.7
+ },
+ "total_mass_kg": 54342.8,
+ "frame": {
+  "z_ground_raw": -0.0094200000166893,
+  "y_centre_raw": 0.00873100757598877
+ },
+ "track": {
+  "L": {
+   "thickness_m": 0.04,
+   "width_m": 0.706
+  },
+  "R": {
+   "thickness_m": 0.04,
+   "width_m": 0.706
+  }
+ },
+ "shellgen": {
+  "hull": {
+   "h": 0.008,
+   "tol": 0.001
+  },
+  "turret": {
+   "h": 0.012,
+   "tol": 0.0015
+  }
+ }
+}
